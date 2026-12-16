@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" style="--paper-bg: #fff9d6;"><head><script>(function(){
+<html lang="en" style="--paper-bg: #e6f2ff;"><head><script>(function(){
 function slug(s){
   try{return s.trim().toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu,'').replace(/\s+/g,'-');}
   catch(e){return s.trim().toLowerCase().replace(/[^a-z0-9\s_-]/g,'').replace(/\s+/g,'-');}
@@ -919,8 +919,8 @@ document.addEventListener('click',function(event){
       </div>
       <div class="header-right">
         <button type="button" class="pill-select-btn" id="btnPaperTheme" title="Paper Color">
-          <span class="theme-dot" id="themeDot" style="background:#fff9d6;"></span>
-          <span id="themeLabel">Yellow</span>
+          <span class="theme-dot" id="themeDot" style="background: rgb(230, 242, 255);"></span>
+          <span id="themeLabel">Blue</span>
           <span>▾</span>
         </button>
         <button type="button" class="icon-btn" id="btnToggleFocus" title="Maximize Writing Space" aria-label="Maximize Writing Space">⛶</button>
@@ -945,9 +945,9 @@ document.addEventListener('click',function(event){
 
     <!-- MAXIMIZED EDGE-TO-EDGE A4 PAPER VIEWPORT -->
     <main class="paper-viewport" id="paperViewport">
-      <div class="a4-sheet" id="a4Sheet" style="background: rgb(255, 249, 214);">
+      <div class="a4-sheet" id="a4Sheet" style="background: rgb(230, 242, 255);">
         <div class="paper-photo-layer" id="paperPhotoLayer" style="background-image: none;"></div>
-        <div class="paper-grain-layer" id="paperGrainLayer" style="background-image: url(&quot;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAAB4CAYAAAA5ZDbSAAAQAElEQVR4AezdS+hlR7Uw8PPv7nR3HuZ++bgRAhHiQBDyGJhMRIQIajCQmQk4UCLBB4E0mIk4SpyIA0nUDCQOjPGRQTJQVAwKkiBoJu3AB5koBkTUL3x6r0bT3Umn/3f9qk/trl2n9uv8T+eGyw1nnapatd5rVe3ae59/59Dqf//7Hx2BMsHHwtMjAf/TPnvh0KUBpa8x3P6zv79/LODw9hJGOdkJRolGJvnbTZeCzgb2XMDkJ5w79OCDDx6dJDw4gYLrGbyFyP3geSVglm9BN+dzSRA1E/zkk08evvnmmy+L+VXE6UgAWsO5wGdQ0svTnHjjs1A7Xox58Fp0ZgXhz3/+8/Frr732iqD3IaPl7PGYNBfNirPbJOro5z73uf8bQWJ4krPlF9+2ZF1JUOcHIXt7e/8MUDSGPbjzzjuPPf7445me3fh7NGOD8PVswCUBWUYmV6i5P9Tys2dXLWSIsYe/5pprTt1zzz3/sUaSwZH1sGvsCMmoMFYBXLluO4KiI/m2UW2BXp2+8cYbTwViVuEFXfcJXUcDchF2+C06/FvCdur666//F4YogtMBL0efX3NWYJCuxKz21/hVkwMgvnKwwbvU+Cxf4Ag1lsgzOmuAt03AU3g4nFTF/4pWhTEEzZo8NehUnjYh1l/n7rjjjpeDj4Nr1OyGrrGgzBV0JgrFDnQ8Woka5Qtb90EQ8bmMb+1bkFz4hOzLAo7iDTgVsMRndoELAte90oA1qmvMgQ5RdCRjyACOCG4mR/dqGCzhcAwB+iWUPCV+q37oey0gF57VM+TLHPnsVZhzaDMNHmAsJlPFxn906AGbFYl+D6IQLg/Ic3Tgbcofc5pDgCDKOiUCFyBxHa7owOdkQjOaAfqAIeU8nBXiulOv7DR3Eb74wy/nhEnx4ati+WcQOjSNxSxIuo9FUPrdTbQ6oeNMgNjkabwgj1MbiaWf/eIKxw950t8AxBmJqRwzEFACMt3Fauln7DbyVbEC2YsA/FtA7TA/FF6Wrc+njULLBAOtc0Ite4D0wGj2sbMWxFf+mDenXxYGXAdlQjukTgTpEIg+JVlYDC/OJ6rXNfr0AaQfChnYHWpa9gqMeSCx/NIaz4KQ/48AAR2jL/WM0W01F/rtJmKVV/ConDLBDOd0ZrCi0v1cRryBW8663jrguN4bl+ba+h38StzF6Euubb+M66708GGx3DEGAUvH/V1Z+N8oR+Eq4Itpgq1bEdmF6NuVrpyj3SY4tgKroV4JuzL69ZbDj10GvWW/y4Iioqs1P4SzU+Yk1jR2BEVjnuxFlxTCMOZWhThEGO8M4jruue3O5S418L777hMoAcPqMCew+gAeTn9bkNhFRRSx8VgT35BOcwfaEXKCOcdJ2/KQsm3xnAZN/nDyUtCc3BEy5B9697vffWU8P1fEpFoJwO3Z3t/+9rcrP/7xj4uBuTkgVk7sV4Rs19w5PC2ay0+ePEnWYHyCSZLZvZWenOC8/McUha7ln9jqHXrGCkegwXLhMznChnPxjPivkeCsR9CSrzG3f9VVV51+9NFHrZSZEleut3YAfg3eoswQ5t56Dj9b59CxK+c0qc8DDifE6/ClEhmSVEWAFUBtvIpV2YlmF1+hR5CaomLOQ4bB+QYTe18JPra79jZIOhQ/XKJyrC9M7O1dEjL42uFyJ3aGkl5+NvSgCbCLZFotfVnMCqIbrFavS9dusWFspdl22TPUfDjjBcIG3txBIOTabj1rXhIPQZ+jFp2V3iogO8pGLMIeSX9TtFP2kE2Gli0bsZ0SIJi2Isy7Ao5mg4Zk2i7RdfPhLFus/imbO54FHbLtKtoFbBdIwz7Ph63UC8h1L+YUkJcJtXzJrWPhhQMfvZLsxWAtrmti9bvT8caqltHRENQNBjqDzAV9bXgxNd2NAHjMOGrL2hlPkgRlWuhMitB9eZAKqoAeRLaitIJC3MZnTgwzkxXpadVsW8IHxdN8KNUKqhWrmilkmOuNfg2HnnjiiX8P4bZTK+sgSVb5WWet52KPJWXIx9m6owDHkiKmQbInnqMyn3nmGY+Ine5djtzaDdHbxsXePB+Afg9aCbYtgB5hY7B/5MgRT7pUmmvMpPENGQkVnluZTQMTwfkvBQDOj3b0HbrnHJR62qKoBb8Vux5dMbC6Ztn+61//+qqnnnoqJ3bWogkfzoJCX9dtGWmLUB1TwvfvuuuuUyH4XDjsNdqbOqmvX4eNLR+sAA9YmnM7ME8CZiWMrojR3wL+rj8FJ06c+GvE1XXVKd22P8TCN4tLm1fyBq3JhIwkHQ7I48s+8IEPqFInOUFMNCNfFFnFCmO246W80O06YiuTHNdk235JovBAiWOvYJe43CfLfB7vrI1kvRRQ7zh0db6HPx7guL4v1Wv3nLMbygsgn25xk8MyHntpAkWAgObJf/zwhz90XVJFk8rCWdcfDlMIQtziD8dAZpwjR2H5zVbm6dqwySs1BdfhtuhI2FwZYgmyGvFQ9Hm865Z8MuUt66FfYcODQxA6wG+fbAkYVhGgcwGZ0fwcsMIUxhzaHk3osi3hp9t1sZm4HlNjECvHLYmkKMyyYBrUCbW3WqW29SU+cwoNL9tz0I2BXYkM/YsBfOzkRgzF7aUOsVq91imPScT78UjPNTUleU3Y0azHs5sIti1j8PowW9AyQqvOjwL5M6fYVHy2ka9lQiWsxrWsQWP3K3kVl6LVtnh2gSPbDxzy9lz6IQ5HGdZTdO+992Iq8Qwvxz36iQGFAjhBtrvpKFRJLat4SrgkWn3o2Gv16y8BxSRu2sQXdngIQXYaN7621dUQlVDkydXq05/+9Jt++ctf6l9YwYkkvt7znvd4PmqrjlH66DM+DeqvWKXu2wivp2y1Ktit1MYcxJp31wVwLIJbriSqxkBSABoJyck2BnB53rgF5hVWa24KZ6WJ35LCQtv5GHHkslh7eXHo85///Ms33XQTPzYTHNa47kooAeVWHVPND2Xu80ziMdafA3aGq8LAzF/ykAVKXO6PBcTBS8Az7ZJ2W74lOjKtOPFPKw76eW6qVRT4bM36/qgg81ugdg957F42IMoEkstRoAq0gwqjdFzY8z0eQ7sVGYlzDXbQyLJ7coKX/P8fyGRMtOVHEkGJm9Mnkw9jtOxh6xhNa45v29jUkmVnUIx8B+xu0dU4tgO85rTuGHKeerKykxKc+5gyZKWqhdCMb7X4OZ9Pv3u33347uS3aDhdJdov12roY/OSVHPO2PKBfAzzHeviQ4YELGVO2snPStp7w8wPx2NB7fmrxtyLMSVnCjIcdWpdBq9XfM234E/Ho7oNdZ8cMF5Ac+KYx8TIdnmIt2Hv66acZ4PYrGQM5AhxOT8bWNHjAeni+CaPH7ODDHH1WDzgvdP1NdoDDyRqTGqtWgRuw0V3G4Xhm7KRuDr4GBSZm2npuF+MyzrZp9nmb1cUm/Dj6+9///soOMaF1tABC2OEHHnjAUy8ByKL0bRd5PNrGSlaJG0EvmUKPoA0+El3L4Oxcv0rx+vjqpCkyYD7D3g033CB5Vg0eQXb/XfImfGbYtg2fXeJ6Z5TA8bETGX4rbM/zxTzjX73nnnvOjBuRSSfatQKv20oFE1xbTavcwVP5WiKaOiHrqfEm/PDQ/qUIoEelVigGl4Psl6QeD7rXrr76ardiCjLrEnSPJ9HAKW4tGXMAnwKuaekACR+2KaryVxwJHzb1dBk/++yzpw+SYMZwioKQt5eDYHxRIJRY5RI4Jt98z9kx4oE5vpBTT0uCVao1hybpCtsUx9+jTWOTC4FMICd0YPfXGj2fQz6dsxcTYQSNgSRO3S6pKgkfk/NGn+MDX50bwKuxWtK4MFzi/xFjbTQrCdE2Ifht23PjQmZeqblI5CfZELLckRivIsm25KbOGpkYamQ1ptg2VaFXcFnR2d/85jeuQ50za4N6145awJxxyBGkpb+XmiO6owkdx+LtmUDmhO3dfffdfLEVZlxHX3QUPr4C1euacw2dE+fMWMbbas1J96OIvLIz7WQ7R7FqSomMQHCY47Xg/euvv54zc+TVvHPGpWMCzlntHN45NEfi7Rk/BRT92a9//esOll4LwsMliBjs/fznP6dfHFxnU2zSZPUVKy1v25JWzS4eutdl0xijO4BeXJYmRACaxoYzbnE4nAyIsfvb9CA8IeZ/sQmUHIzOOAFX1Vo08IpLfwgUiC24OR+2Ch6ZvfnA46llH7rmmmuO3XzzzWibsTARwC52R/fgn7Al+zsmbMMeRowx9OZCieedgxXbI95+UAbVIUOQrCTFlaWWNvABT55rtRwHaS5WYXc9S4jhLzw5sOxI17/rrrvu5ZMnT1rFw5yr9I+35OLAu7G6MvPaHjQZtU1LFxnZ3iTjUPo+4FcY6IUDBwYlBQ3lg/PFhJXk+g4lcUeisATauIOQl22X+G7n6Aj6HTSlDGcDW2yfanOU+djueqtFBV/uTmTlOfOATej0Af294EOuwS8/yFgPR5uUyML/TEw2yOPU5iClwQG+yLENDok48pOf/MQ/h9SiURiMbvFKNujNhXOCMfjAo0dcDILPgQ2v2wwJKGaL7mZX4NBrrWI/hiiTVye3loAvF209Z+wt0Ng8mgzsFy8PliyAjFdAtYzuUWUm2raV4O4AsA5keXo89/zzzw85YbsVgCW6BZe8JTxoBcbq1U8Qttp9/GGaYPEj4YsvyRNUASzQva4iHPIBf0tuJ8AOFTDE39GtO+Kc/A8e7RrdNT19o4o7ls2OYIA8I3Bjss6dOHHC3/90TqwD61QucCDLmmzDMTf/CmOStiQIvnyq7eyIef0z8Syd/fwIVO/TBSxs9ktN22kiiLEnV72CSRP9L3ECfezwiL7h2fVM+MJWsMZ0DVzeKfc51c2MdNBlpg2yUFafoCXAQ/+xxO3/+Mc/FtwNea8nImxnq+3XKqy3OKbwwby+oipp9PFZ4UPxyTT4p0AhuGRN0ZkXO6BfglWd7e3eB5cEQ/1SGCFgiHYSH4Fd3XbbbW6lJmkrAgFQpRX6og6tquN33XWXYpDQpCx8sCOIQ4aEP8CXAuqSMyFH4Vh4iqIm7XKFoJxE7KmRrUg/z6liAvN4Fy0jXE/ILuVZDU6stW2ZRhBqnjy3bctXSRzi33/ooYf2nnzyyW57rgj5sgubyImdf9/LjiFdlermUAxT/NJXQSJ4Ennsueeeu/I73/nO/ynmtuqGtUcDZp14g879qdUpWILe0mm1CERrbhucxNI5yvupT31KMU69yWrKCL/oaM4NIPknF3mafXWuzIkF0AcSS1eGjS06C96LpzUvv/jii1s5RFMBDJi77TBMYm2DoBBz0bp8Zp+2VMIWkHCxHduey6An/NRXJNdutGg1hi5bv4LK4ocSnOdzy14gdsnWVlUg/sdb3/rW05/4xCesZuOtIYx1z0jhpIyg5Vi6/YnA+PnN0MFlUtYBCATIUyqrAfREhV1DMevRFQO+558xZbRzhELO46mWO++WpQAAEABJREFUDAtlDp3dr6NrGhuBrqs5Mez4q6m70KFqNwJczC/tStwcHr4LaIaOJ5IrKX7B6LLjoYlxN9/qRCwVeFpNxbxk9RJRzO20OxXkxcoiCMn5CUbJU8XIBD7ZEbzwaRyBcd+8i0sEHYC+qYSYR1cnBD+AtxqtcDb3fgeFYCaQc7ETLJbnr8ERWMbOtO0CGb4AQUnI6JPjmqNNuIEvDuZrDEMUBTlXxFsa7cXYml1nrZwBkxKaXYM0UXSuwwrPLzfQ1r+DSkLyV7wj59fF8CWrGGotEnoPeUwnGZ5rCvQQQwt//Ac/+IFkquY0HwGwHXGa8wk38mUrNC2g3lJpX/rFL37hup+Tb34xRKG5zatP7llfLc+KFQN4NHNsR+uZNPrUb3xd8qtf/erKwCvYaLb7hC8uBZfdeuutxxf8W17sstOc8zrOVuHh+2zH1qa+cscdd3iC5cdna1TXcAp0iDkdBTKHbgaNYplbJPwfE+kcsLT4yTv7vve9z66hYI0PBF/4whdee/TRR8vn+6PyojAs3ktT5UZglyaXcIFRKfo1JHwoccNuldfzg+PgsZt0xRFj98YONsnWQcZigj8BG4ENWR7iZDm2MXrQ8aWQ0OsmX3qY4QF5uRj2/fKyZUfBzhZQoPrd4HdZePmWW25hp4U4ZmufebXq/X1wPdmNIzCqwV8McKDDj3QUzNn777//SDxvTg6HDFtN6o/wmXJ6LZ3QtxpnBTr0uO4N3XdajTmge6HsSDydUkDwMWx+7Ab8aU42kOQ20E2UeMyNqUvCbDuiMFwu/5WdbWrPSMTR94J7toKgXz388MNnb7vtNskxFMSNwEdCDq/f5KDhhEOMpOaxCp71Lw0khtWKjZKyHl5owo/ylyF0nL7zzjsF2HX4AuH2PXr9GckVP/rRjy7nV/g3tjCsSgW9vcYJzlkJJiOCw5gl1YkNj4DnfnqIYVDAFX/4wx8kfrYtBe9GN+z0AsO1r55Lp8oaGfRoIw/73WGxptlifPqLX/ziWQkO3sULI4xxKbEggv1gn9lBDaWS27s+LlEdgbQSrZqa7aWvfe1rEt+aq2kv1tgus7OVFL6effrppxWOJ3P++nLo8mL3ENeWX0P4Fu0gbm6C/S6KQonIK7IlFI2Vom3Nb+AiGBI7FIAN+ilEFKKDHRtqUgmkq8a7LFj1Y35lHn65bqZx6PKDBUlK49ZX0LjGdzwVDV4ye+iIidtG9vbw2wyGEixAlGeZh0+ePOk0fGkoL5PB8HIr2bcthVNoM+8uWkEYsrWWj45dNf5A4/DpaNzXertW+nv2s5/9LLnipS2BzcD1HZRzuW/naBZdJjhoKxilDGNAKchzZzjyyCOPuKZmXLN94IEHHDTIaM5viZSwMrCDYqIAHdLc5A/SLJigN/ty9sYbb/R3zB176DodBS1OaOqitkD8tb1ftkhkSnIUip/51LSdTJ2g8aKFTMMmBI07G7ePbGzSBHLjNgmxQEoSw4Pm/Of73//+mRMnTtTbhm2tl/Rw2sOTHGDyOHpeyPbfTqbh075boLEtb3sNbc7D9913ny3/8vBLPCSKzyU1vOttLw5BYJzjZddDF+iV2NYy4EvwOy95KHF1n0xbuRjbKep54yN1lTCKsSZrYBShNb4e1zS1jpp+7pgTZFkJYC7fQehe+fKXv8zvlBxJBg2BfEbXmEoo82Lreu/Qlfoxwx8Q3d7H7VwzD1HlCtyZyKE1y+kxF4NXWsKL+cEuvqGVSWkKSHBzOldxDNM/hS9RQ7xoWnA4ApsOQtHa8tx6sGEniY6g2e4cmMjs6Q99TsJ5RzLP/h7NjAEevDWpOAB/uMeG9HYqdCoI+HIVZ34+52s+OvHV9mSHT+lSkJkoOPKXv/zF/WgmZBQlBGZcbs3ZGvJ4TrsX16vj8QDA9rOUl52A3qyLU7mQMm5pK4BkkqUYtWMyBNMWW9KwKwe8xJd9caQLTjxznzwAT7c/Os+xMQbm2Igvcr+XCxx+DNh54Z9Rirc4e4899hhDCcPIKMoQGpcgGM0tpCSq+vtxADvz/ve/fxteu4JAaLNYzucxO7PdeX6qRS85tk2y9Pk8xdeax9/CZxw7c7z0y5gmOyJz+0899dR/XH/99cb4xCnTkW8X0ZqbhJCXLgWcSsQeZn/mM5/5zxgQAs9ZRlEU6IN/1kodVLYRxh4F2OK1InJgWvMtHD/PxFbmEIWfn3CJNvCenXuiNCXXLiJpdkGHQHYmGQNf6Ds9QaM4k1933XXX2eeff958oOd91nYO2iiRpaSsmJLRRIRgr65styV/6sdcF5zoOxQIYJqLLw5Fs/gjAVZxi5GtbG7NTeHEwDXeiTSvGDyCJlla4znATzxzaDMNnew35oOxfgvYAso523oqkBKZ+5zL/bqN3Oy76DeTGMRWN4juxocRHM1tvu8zZkxTbyh00FA46Gqhig/U+AONY1eR2BzgTlbgvY2ZfD0XNivg5E/w+DvjDVmd0IN3xFQRlZIcOP1zExbVRtwYBglKptxnbDOJ4Uw61WbCso25LjjR9+Ah/yhAgsgc0leKecP210lNh544u4yuoB074VLQ28UivvJg5VtEG4tRglWFVSXo+p1Na2ZbY4fbQYeeugqT2NCnMJwSFULCVV/sa/HCbbv1VypmDemic/XBD35QATcXwQxJ4p/kjNCKl+RpS7Kcs4xjg4NYHqeWAnt+rgqGd4KiUi9b/3UDusSw/upo1uMljWqzikseiWNwiWv1JR605lo4cg9ia0umU7f30/+M+Bx+4YUXxG+JTaVMttWxLef1yW7pgDefwYMPsc3j1BKOMIMq0E+T8XXmS1/6EuHR7T6MalWUU6QTqaB2xK1OBMZrR1tcnqZzzk6BpraHDFuXOf0M7GSLNuN23SrKqRXY6Qy/nTFKe9gs5h1No4MeXTnFLzEDKe4x6Qd+0azkRl71z/9sNvUaX7bMZ599VvCSoDUJ4VZgiVtPrVoOU2hnyDRa/ClR4bRDisqrnUAH6CNDH3gx3zkAMQDso4fsAZKt0B1TxMfl5FT44IBT+9jR5c7Pfvazy7/yla94IwUlcXhK3+BrUECgxpdjsfQbcvIA39P8VKAQqjAtBkYN8oTDTpH1dUCB9IIcdG7CvZkhzyGFUSpRoCSUrgwSny8hcOzpyYNsQQTe48ep4LRYl+LoKJ8C4uebtoN3vetd/3rxxRfzgdMOhkZ8OppGh++gnJJQkHART9uzsbiIj3yJ6flfVSaqeV8MIoSAeRznqQTgfK/4DsP24jWkB+uMO/KRj3zEKdCtmSKiCzVddOqDsm88BPjJzfQCSu4Q/QY+CsTrOHwbcyUi/JAAP4bIaEW6wRd05+JxLZvQSYS+As7F7dKF13wTwiY7Hrv4V9OIFZnw/B5/2RDCXDNKQ1VFOSYIwNue9WuglDJOkFcadjQczkF/7Zvf/KbV74fzcEPyavlpHLa6/peF5B8NTTtFIlit2MCW9XBWw55yhbEJbDBLXoEUZAksUBvdni3Bb0wXOzeIC4R59+7oC/RG1/yFZ9Eb0+cRKdARPFWjslSb69r52QvfhFF8AXOhB89hGCu0LBD4nPAkY+0oPZzFMxcUGRszPTvJyWPy6ECXdaa58M8jyXqLdVpWIOwXB9d+9oLEV3+FHCsw+0dXTTI6Dt8ljr5BuqCxHdsxBmnKCYbnsdUlkX7mmQIQwrwqc81QtQ4DlLccTPhw0CraCFRWEK2nLmVlCwKIqd4HjswecmwQtgqOFZfJyMj9suVL8q9ADtFmEvOCyiaQ8XWrqFrxqelGxxFHv+hg5xidYlaYYDDmZYKPnDhxIjGF1BKvkv2JSnmNCZLmRyDKVdMjiiR4kIEm49H6tYbC6AU9nFRwVg1benOZectWEdRJYlONK8WbZ2uJy30xS6s2/LPiSzpzINO2Wrw1jV2mvNy0+OixKwHFl2nwilkad50YvfLII494KvP/wlDMgVr2CT4rXhXPZpTIILZ1l7YEagXnhK2SGQ2HJveNdwJhtwcXEr+NvLHCaMnjDz/ynBXfkxH2yIPbnkzTalPRBa1HlZKcacSnk9918uxEayXZqjf44l3ycX8u2eKPJB6PJz5NvjCQcw5WdVHZzv8a8hSMIEQ33bdzwIHN5ST1TYSOdIsV7ZE4uFkRbDU1BvgFfIxmak6g0bT0sRvQYx6gLYHfYlDiDtK3mulMMjYSlbDDX5zBrO1RPffcc8ciiQKb8AIdkLeZc48//jhdeZxo8lckeUNe4GznteN0cwCrxCgafUC+a9HV1157rac6rWCiK4HeWod5soH+FJDhXKHtaMP3Uj+/jcVH29KJ15z2oKCgkgxB0SHYtUBrXAJidIzTF+SeM4i/+tWv/v2OO+6w6gwBp4Br+CuxqswJhLkDQxSAc4FtjM1+hGYl+NfY/3rPPfdouyBWwS51o+FPidOHK7c9uKVwxW9/+1sxFTO7EF1kDsWAHwpWrFu6zLfwNQ6/4kz0BplAgDYSF5MSiw4DCNT0Z50ASS2JOUxWiWv2IylOkq7BzfkCySY2KqR0CxG6JSiRhBw658hJ9OsvyUixwB9Q/zH5mmy0efljH/uYmKYib1GGXAdJ9pumT/LpNs7At6P33nuvB0CKJeOHWvzOE+SlaxpCgy4oEAVQak71aYup+d1w5vDdd9/NGbrmMKKbo49DVsiQTHbXhTZE28LjF7DWXImTSP4lXBTZa/Ecn/3JNv4HdPOJaLVyl2DVGprji34JCR87IBwd2ik4EgSpGFTQpX/605+cWAN3UT/H4iBm9UpcrYjhbGCYOX8R4BqcggOxLUSgybGSlohgJ7Ar4JeoKX70krFBt06sXSQFvSBQONlHO009j1SBnX3zm9/s1yWZFn4Kki2H4tp59pOf/CTBCTHFte18BNqbFwa29EgAR3LyB4O1rf6FfOKRi20uq52utQIVCb/yM/dOXsRE8ZiDc3hs8ptcCAoSrA75x86+973veYiRFS2UtYhclbaSxzEJ9obJkxn/+zi7Sw6ybQwvWKQwiPHQGd3ZH7YI+GyGKULJnKARg53nIDveEmzbzPMTts2etiVZrRJmlbQY8wqn32kQjWALOl7jJXBRArfEgAlaRQwmyBZN57wdzp0Wdw50a+6gONtZM1lR6W5/PPLT5sORJIG07SxUrjBaBbxQzBD5GxJv17KAjo4l2KoRVB5YTZj0t4I4aNhy84rMcreStWumsG3uLdmuVZO3kYOwx1O6coGVfTxTkHfKUxvCBzittnL14MvJGmDZQKuovDUvNXhD2BxEBMq94xw7rXA+zhF7UBpxKP2nty54T+QsKrrQipuYe0SrGOHMTUJiKqkiKN7seNRXohnAkBInKHuPPvrovwfP5DUktl7bridMaDlZyrpYfUXJ9in5aDzL3ojHFOMW8xJX6hFX+ktRDr0uLXDi7JKWDp6BkPySP1DDnxYhhW5nhrnO/zqCAfs333yz62Rt4BCvyvP3QCqRo6XTYlIAAAgqSURBVEN0B8GTm/yKovJWRpLJg7MS2GA8BmjJGaPZdk5sxWvQjrC7vH2iB73bLW3rxQyaJnDEhBWVHFoLd/2FlwjbnMCkcfV1/JZbbvGinWJTVmeWaZwBzjWcnKwr6csEEy1+sifI0vRQ4KwEydYmwvwVPnvE6T49+0EGyCS7bvkOFstl6xRT7Kiu4Z6SdY8q8Ww4Dhkg2VZrdDc+dcAkAtSEZAue6vX+sjwh17StMZmgNQencPI8e+mCL4EN7C1xQ327GDlD8wfFi6e/J/J3WHWiFVb2xQJz6YBbohN9kpG+gpNDQ84jTtUQdPUHj8BlvKDA5XFu0XBKm3FLWjLJHuIxv1S2orCb8A8Myd4JPlaVw1F+acFWoBC1pQ4JL3crsfcYt6QZ7ccqzz+82LhNIrx2VvLHgjuqbGry5MmT/xYHtUUONGQuSvD+/j4fFZwA8xnkZDfEL0OFfH8nTEfJSFcvjpEIlze2l3RoQMbZ9dz25PHcVuFs/I+xrOieYWGELbVUOKpg7dylqz4VmaCPjdFPf/rTV7773e8qohitbEnd9SMhdvwV9vHR74pJFgS+AatGkuETBC1bPDp1D9+bSwSNr+Ah36rr0UccHZychhtcw6g1n+IYJmrP4HmVMeU0A0yUuKV9QQMlnxUCEi6C4C8OHLpW999//6n1P/uX5uJLIdR2BXo3HwELSf4CoyuqGPvwvV5N7JAottrS0Y0C+QF/D6hljfLteJLdSWTXSaPqKxLhulE+KDA+/OSTT8J1CSvZwjHHecEq0bZDgE/AzDcDEPyuH36pUfLP6SsMK27UJ4Lo0E5B0Ll3Vwy2SLeDLRYrn1+tuf8unIIU5wun6EimbagODqKcSAE88sc//vHoTTfdREDP+ODfe/HFF6945zvfyeHeXAys6A7WgatXUJAd6HP4wx/+sFXmx+dsPZCwmjlsZn+NNrbjAf0NEJcNZCC+9a1vXfmNb3zDQ4sY7fyjIFN8y4RKmmtHpy2c8qAgryYOnn7LW95y6u1vf7sfw1uRHa3O1VdfffbYsWPwuSigSzA3GIyScIv+2QiYVWbFWVGtQttC7CQLf/y2e+P/ExHJFYf6qSCBh+OytHrHO97hVsnCcrtU5gLNEMiThTc038OXQp3W0vvYHsXMQRTDfsDpZ599lsNgJufuyEI/G2z9oGWDFb5N4sVpKqiKVwxLh9iRF0iJ3//2t7/98g033OBwt3rqqacuuf322xVDSePA2bsHjoLxt1wWGsi0disFrc24rmV4GghOdM797ne/K5kpBTHV/AiWoFGQCQSWY3k8uw0HnFjJm80zQGh7Ykc9LaDmevgZeiUX9PjKQcTPKVmSO3TgcsElXOixWslhW47R3nvf+97VRz/60TxOtOsvOypYD1dHH3jgAYnEn3HaMmfGHXQJhgmDXn3b294GR8jqzjvvPPfCCy94VCmRqzDQVsJA5IBghgHjxRAyy4OR4NfGL5Y5wkA2m2sSeFDj81jiFEceb9vaXusCPnfVVVedEuuGUIdRkKYiP36X5Vl+ubL5wz5toiu/JLMcI3KB1to6Xrvuuutc1wQencQDfQAvud50ONxwAH4JcDjxhQNOrYsCGQXiZJ8KMJSyrdxNAjX58ZvqUL3X0mv1lAU9KWw1TmELF8+OKhRb5f50JsV8PZF0xpxnEGK8RneNmFlsfOdzN1F36gTX8255OuWh0AFGQjfoAqEwVFJ0Nz705CTUkxzmeA8fiePARrICz6kS7xJSjntyZgys3ORTyLYy/HVltlXSzddiBJVPNX50HPGTzDKRLXpy+UNHax7OqhYzp3D0cE0YnWxyDCDDeEGy3W6cGh977LGjTzzxRP63KXoSgm/IaZUbMd/3fjoHHK8+0FeA5YsLwZMUlxOnWgFIdCNfEkgXWfgVXBoHjxYuur2PFSYJPeSOBuyxWFp6k4qImes92yZfHaYERxQlxhbrGWp+IJ6ELfyiVGX12O6+++4zH/rQh/w7mAIvYXQl3T3CYhBOuEWzI1ihZUI9v5WEgrrZVXAp2c3ZYaRtcTC4azayN/xczy1pxlZpkhO5cTBrxipiVNup6LpYEZAZVY1gMFxrbjGEQpW1wR94q5RsMulihOuI8SgE78sBi4MZPBKlQEbll5MPPvjg8eeee66505R0jb4VzafG1CBKcsUg52CI0Plk7ssYsQVZ1vl/0j+CIQFWjATZ3xEwGOgPQlTYEU+wBgmqidBllf890LYhgYnuG+MTCT778MMP+7mMncb1WBLmGIcO1LSSJ0E13tjqE+syIfA1KO45OxY+iyjLY88xBpg4EDz00EOXRHAcfgidlBVJVkjobCk7sSGEKcahYMb0rM/ZeOiQdyCrxil6iFFxWoHmBba1W0hiDji6GsbmEm3EyuKbpEvE/S+6R39VyWigmt0Luxb2RZwfHY3r6ytxAy64HJZkYBZOIPRrSAYEchvjFUXWESLSh5xkbxod/MsOY/UMSZqjj4+txA/JXISP3dMuIzetGKf4CFQt1AQo8bZVDpW43D8VLx9sIQJiy6FMYle33norPk5m2l21io2eUh776CtxvX4ExAGv9q1HkwexcshzwKn1ZBJ+NQsq9ODLsaWPvZlvdhtyJLC8bWvxspMt5ZzdzO544W1SMcsYBB0qnHVybQYv5mwhwLZLGac9bTn8zDPPqK4kZ+aXYObAjLEoJHo6mgiG5PV4A+deOhVb9AX6stiC+dej64RsdvCmQG1OjWJs7XazVcTA61V3DfSPMtWTYhs4i2cs9m4TxT1Iuw/6dKn5LwAAAP//wMqfQQAAAAZJREFUAwCcCBdpfgo5oAAAAABJRU5ErkJggg==&quot;);"></div>
+        <div class="paper-grain-layer" id="paperGrainLayer" style="background-image: url(&quot;data:image/png;base64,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&quot;);"></div>
         <canvas id="behindCanvas" width="704" height="498"></canvas>
         <canvas id="inkCanvas" width="704" height="498"></canvas>
 
@@ -1008,6 +1008,7 @@ document.addEventListener('click',function(event){
           <span>Color</span>
         </button>
         <button type="button" class="tool-chip" id="btnFontCycle">Aa Med</button>
+        <button type="button" class="tool-chip" id="btnRulingCycle">📏 College Ruled</button>
         <button type="button" class="tool-chip" id="btnInsertGooglePhoto">📷 Google Photos</button>
       </div>
     </footer>
@@ -1082,7 +1083,7 @@ document.addEventListener('click',function(event){
       </div>
       <p id="sourceExportMsg" style="margin:0;font-size:12px;color:#334155;">Tap <b>Copy All Code</b> below and paste it into your GitHub <code>Index.html</code> (or QuickEdit):</p>
       <textarea id="sourceExportTextarea" style="width:100%;height:140px;font-family:monospace;font-size:11px;border:1px solid #cbd5e1;border-radius:8px;padding:8px;user-select:text;-webkit-user-select:text;"></textarea>
-      <div id="copyStatusBanner" style="display: block; background: rgb(220, 252, 231); color: rgb(22, 101, 52); border: 1px solid rgb(134, 239, 172); border-radius: 8px; padding: 6px 10px; font-size: 12px; font-weight: 600; text-align: center;">✅ Copied (155515 chars)! Paste into GitHub Index.html or QuickEdit.</div>
+      <div id="copyStatusBanner" style="display: block; background: rgb(220, 252, 231); color: rgb(22, 101, 52); border: 1px solid rgb(134, 239, 172); border-radius: 8px; padding: 6px 10px; font-size: 12px; font-weight: 600; text-align: center;">✅ Copied (171600 chars)! Paste into GitHub Index.html or QuickEdit.</div>
       <div style="display:flex;gap:8px;">
         <button type="button" class="modal-btn primary" id="btnSelectCopySource">📋 Copy All Code</button>
         <button type="button" class="modal-btn" id="btnShareSourceCode">📤 Share / Save</button>
@@ -1711,9 +1712,18 @@ document.addEventListener('click',function(event){
         ctx.moveTo(ox + pts[0].x * sx, oy + pts[0].y * sy);
         if (pts.length === 1) {
           ctx.lineTo(ox + pts[0].x * sx + 0.5, oy + pts[0].y * sy + 0.5);
+        } else if (brushType === 'pen' && pts.length > 2) {
+          // Smooth quadratic Bezier curve interpolation for fluid Pen ink
+          for (var i = 1; i < pts.length - 1; i++) {
+            var xc = ox + ((pts[i].x + pts[i + 1].x) * 0.5) * sx;
+            var yc = oy + ((pts[i].y + pts[i + 1].y) * 0.5) * sy;
+            ctx.quadraticCurveTo(ox + pts[i].x * sx, oy + pts[i].y * sy, xc, yc);
+          }
+          var lastPt = pts[pts.length - 1];
+          ctx.lineTo(ox + lastPt.x * sx, oy + lastPt.y * sy);
         } else {
-          for (var i = 1; i < pts.length; i++) {
-            ctx.lineTo(ox + pts[i].x * sx, oy + pts[i].y * sy);
+          for (var j = 1; j < pts.length; j++) {
+            ctx.lineTo(ox + pts[j].x * sx, oy + pts[j].y * sy);
           }
         }
         ctx.stroke();
@@ -1763,6 +1773,7 @@ document.addEventListener('click',function(event){
       var selectedWordRef = null;
       var selectedPicRef = null;
       var cursorVisible = true;
+      var lastWrappedWordState = null;
 
       function redrawCanvas() {
         ensureCanvasSize();
@@ -1889,9 +1900,19 @@ document.addEventListener('click',function(event){
               ctx.save();
               if (lineChecked) ctx.globalAlpha = 0.5;
               var wordTopY = baseScreenY - (tok.height || 22) + 4;
+              if (tok.blinking && !cursorVisible) {
+                ctx.globalAlpha = 0.25;
+              }
               for (var s = 0; s < tok.strokes.length; s++) {
                 var st = tok.strokes[s];
                 drawStyledStroke(ctx, st.pts, st.color, st.brushType, st.lineWidth, lineChecked ? 0.45 : st.alpha, curX, wordTopY, 1, 1);
+              }
+              if (tok.blinking) {
+                ctx.strokeStyle = '#1a73e8';
+                ctx.lineWidth = 1.4;
+                ctx.setLineDash([3, 3]);
+                ctx.strokeRect(curX - 2, wordTopY - 2, (tok.width || 24) + 4, (tok.height || 22) + 4);
+                ctx.setLineDash([]);
               }
               if (selectedWordRef && selectedWordRef.row === row && selectedWordRef.col === col) {
                 ctx.strokeStyle = '#1a73e8';
@@ -2029,7 +2050,7 @@ document.addEventListener('click',function(event){
         var wordCount = line.filter(function (t) {
           return t.type === 'inkWord' || t.type === 'text' || t.type === 'inlinePhoto' || t.type === 'inlineGroup';
         }).length;
-        if (wordCount > state.wordsPerLine && tok.type !== 'inlinePhoto' && tok.type !== 'inlineGroup') {
+        if (!tok.blinking && wordCount > state.wordsPerLine && tok.type !== 'inlinePhoto' && tok.type !== 'inlineGroup') {
           state.activeLine += 1;
           ensureLineExists(state.activeLine);
           state.cursorCol = state.lines[state.activeLine].length;
@@ -2038,10 +2059,20 @@ document.addEventListener('click',function(event){
         syncInlinePhotoLayouts();
       }
 
-      function commitPendingHandwriting() {
-        if (!pendingStrokes.length) return;
-        pushUndoSnapshot();
+      function clearAllBlinkingWords() {
+        for (var r = 0; r < state.lines.length; r++) {
+          var line = state.lines[r];
+          if (!line) continue;
+          for (var c = 0; c < line.length; c++) {
+            if (line[c] && line[c].blinking) {
+              delete line[c].blinking;
+            }
+          }
+        }
+      }
 
+      function buildInkWordFromPending() {
+        if (!pendingStrokes.length) return null;
         var minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
         pendingStrokes.forEach(function (st) {
           st.pts.forEach(function (p) {
@@ -2055,16 +2086,23 @@ document.addEventListener('click',function(event){
         var rawW = Math.max(8, maxX - minX);
         var rawH = Math.max(8, maxY - minY);
         var fontCfg = FONTS[state.fontIdx] || FONTS[1];
-        var targetH = (getLineHeight() - 10) * fontCfg.scale;
-        var scale = Math.min(1.0, targetH / rawH);
+        var standardH = (getLineHeight() - 11) * fontCfg.scale;
+        var maxHeaderH = getLineHeight() - 3;
+
+        // Regularize words in the same sentence to a consistent height unless intentionally written very large (>1.65x standard)
+        var targetH = standardH;
+        if (rawH > standardH * 1.65) {
+          targetH = Math.min(maxHeaderH, standardH * 1.38);
+        }
+        var scale = targetH / rawH;
         var finalW = Math.max(10, rawW * scale);
-        var finalH = Math.max(12, rawH * scale);
+        var finalH = Math.max(12, targetH);
 
         var normStrokes = pendingStrokes.map(function (st) {
           return {
             color: st.color,
             brushType: st.brushType,
-            lineWidth: Math.max(1.4, st.lineWidth * Math.max(0.55, scale)),
+            lineWidth: Math.max(1.6, Math.min(3.2, st.lineWidth * Math.max(0.65, scale))),
             alpha: st.alpha,
             pts: st.pts.map(function (p) {
               return { x: (p.x - minX) * scale, y: (p.y - minY) * scale };
@@ -2073,14 +2111,308 @@ document.addEventListener('click',function(event){
         });
 
         pendingStrokes = [];
-        insertInlineToken({
+        return {
           type: 'inkWord',
           width: finalW,
           height: finalH,
           strokes: normStrokes
+        };
+      }
+
+      function appendStrokesToBlinkingWord(newWordTok) {
+        var targetTok = null;
+        var targetRow = -1;
+        var targetIdx = -1;
+
+        // Search all lines so even if activeLine drifted, we stay locked to the blinking word
+        for (var r = state.lines.length - 1; r >= 0; r--) {
+          var line = state.lines[r];
+          if (!line) continue;
+          for (var i = line.length - 1; i >= 0; i--) {
+            if (line[i] && line[i].type === 'inkWord' && line[i].blinking) {
+              targetTok = line[i];
+              targetRow = r;
+              targetIdx = i;
+              break;
+            }
+          }
+          if (targetTok) break;
+        }
+        if (!targetTok) return false;
+
+        var offsetX = (targetTok.width || 10) + 1.5;
+        var maxH = Math.max(targetTok.height || 14, newWordTok.height || 14);
+        newWordTok.strokes.forEach(function (st) {
+          targetTok.strokes.push({
+            color: st.color,
+            brushType: st.brushType,
+            lineWidth: st.lineWidth,
+            alpha: st.alpha,
+            pts: st.pts.map(function (p) {
+              return { x: p.x + offsetX, y: p.y };
+            })
+          });
         });
+        targetTok.width = offsetX + (newWordTok.width || 10);
+        targetTok.height = maxH;
+        // Keep the blinker and cursor locked right at the end of this unfinished word on its own line
+        targetTok.blinking = true;
+        state.activeLine = targetRow;
+        state.cursorCol = targetIdx + 1;
+        return true;
+      }
+
+      function commitPendingHandwriting() {
+        if (!pendingStrokes.length) return;
+        pushUndoSnapshot();
+
+        var newWord = buildInkWordFromPending();
+        if (!newWord) return;
+
+        // If continuing a blinking wrapped word, attach continuously with NO space and keep cursor right after it
+        if (appendStrokesToBlinkingWord(newWord)) {
+          redrawCanvas();
+          saveState();
+          return;
+        }
+
+        clearAllBlinkingWords();
+        lastWrappedWordState = null;
+        insertInlineToken(newWord);
+        // Automatically insert a space when you pause after finishing a word
+        insertInlineToken({ type: 'space' });
         redrawCanvas();
         saveState();
+      }
+
+      function wrapLastWordToNextLineLeft() {
+        if (shrinkTimer) {
+          clearTimeout(shrinkTimer);
+          shrinkTimer = null;
+        }
+        pushUndoSnapshot();
+
+        // Check if we are ALREADY continuing a blinking unfinished word (e.g., writing "cameraderie" across the screen 2–3 times)
+        var existingBlinkingTok = null;
+        var existingBlinkingRow = -1;
+        var existingBlinkingIdx = -1;
+        for (var r = state.lines.length - 1; r >= 0; r--) {
+          var l = state.lines[r];
+          if (!l) continue;
+          for (var c = l.length - 1; c >= 0; c--) {
+            if (l[c] && l[c].type === 'inkWord' && l[c].blinking) {
+              existingBlinkingTok = l[c];
+              existingBlinkingRow = r;
+              existingBlinkingIdx = c;
+              break;
+            }
+          }
+          if (existingBlinkingTok) break;
+        }
+
+        if (existingBlinkingTok) {
+          // If the user wrote extra letters before double-tapping again, merge them into the word first
+          if (pendingStrokes.length > 0) {
+            var extraPart = buildInkWordFromPending();
+            if (extraPart) {
+              var offX = (existingBlinkingTok.width || 10) + 1.5;
+              var maxH = Math.max(existingBlinkingTok.height || 14, extraPart.height || 14);
+              extraPart.strokes.forEach(function (st) {
+                existingBlinkingTok.strokes.push({
+                  color: st.color,
+                  brushType: st.brushType,
+                  lineWidth: st.lineWidth,
+                  alpha: st.alpha,
+                  pts: st.pts.map(function (p) { return { x: p.x + offX, y: p.y }; })
+                });
+              });
+              existingBlinkingTok.width = offX + (extraPart.width || 10);
+              existingBlinkingTok.height = maxH;
+            }
+          }
+
+          // Slide this unfinished word back to the extreme left of the SAME line (never jumping down a new line!)
+          var sameLine = state.lines[existingBlinkingRow];
+          sameLine.splice(existingBlinkingIdx, 1);
+          var leftInsertPos = (sameLine[0] && sameLine[0].type === 'listPrefix') ? 1 : 0;
+          sameLine.splice(leftInsertPos, 0, existingBlinkingTok);
+          existingBlinkingTok.blinking = true;
+          state.activeLine = existingBlinkingRow;
+          state.cursorCol = leftInsertPos + 1;
+
+          syncInlineGroupLayouts();
+          syncInlinePhotoLayouts();
+          redrawCanvas();
+          saveState();
+          return;
+        }
+
+        var origLineIdx = state.activeLine;
+        ensureLineExists(origLineIdx);
+        var origLine = state.lines[origLineIdx];
+        var wordToMove = null;
+        var hadTrailingSpace = false;
+
+        if (pendingStrokes.length > 0) {
+          // Only grab the strokes currently being written (never previous words on the line)
+          wordToMove = buildInkWordFromPending();
+        } else {
+          // Strip trailing space if auto-space just fired
+          if (origLine.length > 0 && origLine[origLine.length - 1].type === 'space') {
+            origLine.pop();
+            hadTrailingSpace = true;
+          }
+          // Pop ONLY the single last word token at the end of the line
+          if (origLine.length > 0 && (origLine[origLine.length - 1].type === 'inkWord' || origLine[origLine.length - 1].type === 'text')) {
+            wordToMove = origLine.pop();
+          }
+        }
+
+        clearAllBlinkingWords();
+
+        if (!wordToMove) {
+          state.activeLine = origLineIdx + 1;
+          ensureLineExists(state.activeLine);
+          state.cursorCol = 0;
+          redrawCanvas();
+          saveState();
+          return;
+        }
+
+        wordToMove.blinking = true;
+
+        // Check whether the current line actually reaches near the right edge of the screen
+        var ctx = el('inkCanvas').getContext('2d');
+        var sheetW = el('inkCanvas').clientWidth || 360;
+        var usedWidth = getMarginLeft() + 6;
+        for (var k = 0; k < origLine.length; k++) {
+          usedWidth += getTokenWidth(origLine[k], ctx);
+        }
+        var projectedEndX = usedWidth + getTokenWidth(wordToMove, ctx);
+        var needsNextLineWrap = projectedEndX >= (sheetW - 44) && origLine.length > 0;
+
+        if (!needsNextLineWrap) {
+          // Keep the word on the SAME line with the rest of the sentence ("testing cameraderie")
+          origLine.push(wordToMove);
+          state.activeLine = origLineIdx;
+          state.cursorCol = origLine.length;
+          lastWrappedWordState = {
+            fromLine: origLineIdx,
+            toLine: origLineIdx,
+            token: wordToMove,
+            hadTrailingSpace: hadTrailingSpace,
+            hasAppendedContinuation: false,
+            stayedOnSameLine: true
+          };
+        } else {
+          // Only wrap to the next line's extreme left when the current line actually reaches the right edge
+          var targetLineIdx = origLineIdx + getRowSpanOnLine(origLineIdx);
+          ensureLineExists(targetLineIdx);
+          var targetLine = state.lines[targetLineIdx];
+
+          var insertPos = (targetLine[0] && targetLine[0].type === 'listPrefix') ? 1 : 0;
+          targetLine.splice(insertPos, 0, wordToMove);
+          state.activeLine = targetLineIdx;
+          state.cursorCol = insertPos + 1;
+
+          lastWrappedWordState = {
+            fromLine: origLineIdx,
+            toLine: targetLineIdx,
+            token: wordToMove,
+            hadTrailingSpace: hadTrailingSpace,
+            hasAppendedContinuation: false,
+            stayedOnSameLine: false
+          };
+        }
+
+        syncInlineGroupLayouts();
+        syncInlinePhotoLayouts();
+        redrawCanvas();
+        saveState();
+      }
+
+      function toggleOffBlinkingWordOrUndoWrap() {
+        var blinkingTok = null;
+        var blinkingRow = -1;
+        for (var r = state.lines.length - 1; r >= 0; r--) {
+          var l = state.lines[r];
+          if (!l) continue;
+          for (var c = l.length - 1; c >= 0; c--) {
+            if (l[c] && l[c].type === 'inkWord' && l[c].blinking) {
+              blinkingTok = l[c];
+              blinkingRow = r;
+              break;
+            }
+          }
+          if (blinkingTok) break;
+        }
+        if (!blinkingTok) return false;
+
+        // If pending strokes exist, merge them into the word before toggling off
+        if (pendingStrokes.length > 0) {
+          var extraPart = buildInkWordFromPending();
+          if (extraPart) {
+            var offX = (blinkingTok.width || 10) + 1.5;
+            var maxH = Math.max(blinkingTok.height || 14, extraPart.height || 14);
+            extraPart.strokes.forEach(function (st) {
+              blinkingTok.strokes.push({
+                color: st.color,
+                brushType: st.brushType,
+                lineWidth: st.lineWidth,
+                alpha: st.alpha,
+                pts: st.pts.map(function (p) { return { x: p.x + offX, y: p.y }; })
+              });
+            });
+            blinkingTok.width = offX + (extraPart.width || 10);
+            blinkingTok.height = maxH;
+            if (lastWrappedWordState) lastWrappedWordState.hasAppendedContinuation = true;
+          }
+        }
+
+        // If the wrap moved to a new line and was accidental (no continuation added yet), pull it back to the previous line
+        if (lastWrappedWordState && !lastWrappedWordState.stayedOnSameLine && lastWrappedWordState.token === blinkingTok && !lastWrappedWordState.hasAppendedContinuation) {
+          var info = lastWrappedWordState;
+          lastWrappedWordState = null;
+          var toLine = state.lines[info.toLine];
+          if (toLine) {
+            var idx = toLine.indexOf(info.token);
+            if (idx !== -1) {
+              pushUndoSnapshot();
+              toLine.splice(idx, 1);
+              delete info.token.blinking;
+              ensureLineExists(info.fromLine);
+              var fromLine = state.lines[info.fromLine];
+              fromLine.push(info.token);
+              if (info.hadTrailingSpace) {
+                fromLine.push({ type: 'space' });
+              }
+              state.activeLine = info.fromLine;
+              state.cursorCol = fromLine.length;
+              if (toLine.length === 0 && info.toLine === state.lines.length - 1 && info.toLine > info.fromLine) {
+                state.lines.splice(info.toLine, 1);
+              }
+              syncInlineGroupLayouts();
+              syncInlinePhotoLayouts();
+              redrawCanvas();
+              saveState();
+              return true;
+            }
+          }
+        }
+
+        // Otherwise, toggle the blinking lasso OFF and finish the completed word with a space
+        pushUndoSnapshot();
+        clearAllBlinkingWords();
+        lastWrappedWordState = null;
+        ensureLineExists(blinkingRow);
+        var curLine = state.lines[blinkingRow];
+        var tokIdx = curLine.indexOf(blinkingTok);
+        state.activeLine = blinkingRow;
+        state.cursorCol = tokIdx !== -1 ? tokIdx + 1 : curLine.length;
+        insertInlineToken({ type: 'space' });
+        redrawCanvas();
+        saveState();
+        return true;
       }
 
       function scheduleHandwritingShrink() {
@@ -2093,6 +2425,8 @@ document.addEventListener('click',function(event){
       // =========================================================================
       function handleSpace() {
         commitPendingHandwriting();
+        clearAllBlinkingWords();
+        lastWrappedWordState = null;
         pushUndoSnapshot();
         insertInlineToken({ type: 'space' });
         redrawCanvas();
@@ -2112,6 +2446,8 @@ document.addEventListener('click',function(event){
 
       function handleEnter() {
         commitPendingHandwriting();
+        clearAllBlinkingWords();
+        lastWrappedWordState = null;
         pushUndoSnapshot();
         ensureLineExists(state.activeLine);
         var curLine = state.lines[state.activeLine];
@@ -2872,7 +3208,7 @@ document.addEventListener('click',function(event){
           }
 
           var nowUp = Date.now();
-          var nearPrevTap = lastTapUpPos && Math.hypot(localX - lastTapUpPos.x, localY - lastTapUpPos.y) < 36;
+          var nearPrevTap = lastTapUpPos && Math.hypot(localX - lastTapUpPos.x, localY - lastTapUpPos.y) < 42;
           if (nowUp - lastTapUpTime < 550 && nearPrevTap) {
             tripleTapCount += 1;
           } else {
@@ -2881,9 +3217,11 @@ document.addEventListener('click',function(event){
           lastTapUpTime = nowUp;
           lastTapUpPos = { x: localX, y: localY };
 
-          // Only jump cursor when user taps 3 times in the same spot
+          // Triple-tap relocates cursor anywhere on the page
           if (tripleTapCount >= 3) {
             tripleTapCount = 0;
+            clearAllBlinkingWords();
+            lastWrappedWordState = null;
             activeLiveStroke = null;
             lassoPolygon = [];
             pendingStrokes = [];
@@ -2893,8 +3231,28 @@ document.addEventListener('click',function(event){
             return;
           }
 
-          // In Write/Sketch mode, a single quick tap (e.g. dotting an "i") stays on the active line as a dot stroke!
-          if (state.mode !== 'write' && state.mode !== 'sketch') {
+          // Double-tap toggles the blinking lasso ON (wrap to extreme left) or OFF (finish/un-wrap)
+          if (tripleTapCount === 2 && (state.mode === 'write' || state.mode === 'type')) {
+            activeLiveStroke = null;
+            lassoPolygon = [];
+            // Remove the stray dot created by the 1st tap of this double-tap
+            if (pendingStrokes.length > 0) {
+              var maybeDot = pendingStrokes[pendingStrokes.length - 1];
+              if (maybeDot && maybeDot.isQuickTapDot) {
+                pendingStrokes.pop();
+              }
+            }
+            if (!toggleOffBlinkingWordOrUndoWrap()) {
+              wrapLastWordToNextLineLeft();
+            }
+            tapStartPos = null;
+            return;
+          }
+
+          // In Write/Sketch mode, mark a single quick tap as a dot so double-tap can cleanly discard it
+          if (state.mode === 'write' || state.mode === 'sketch') {
+            if (activeLiveStroke) activeLiveStroke.isQuickTapDot = true;
+          } else {
             activeLiveStroke = null;
             lassoPolygon = [];
             redrawCanvas();
@@ -2909,6 +3267,7 @@ document.addEventListener('click',function(event){
           evaluateLassoSelection();
         } else if (activeLiveStroke) {
           if (state.mode === 'write') {
+            if (lastWrappedWordState) lastWrappedWordState.hasAppendedContinuation = true;
             pendingStrokes.push(activeLiveStroke);
             activeLiveStroke = null;
             redrawCanvas();
@@ -3129,6 +3488,7 @@ document.addEventListener('click',function(event){
         el('btnBrushCycle').textContent = brush.label;
         el('activeColorDot').style.background = COLORS[state.colorIdx].hex;
         el('btnFontCycle').textContent = (FONTS[state.fontIdx] || FONTS[1]).label;
+        el('btnRulingCycle').textContent = '📏 ' + (RULINGS[state.rulingIdx] || RULINGS[0]).name;
 
         el('settingsThemeSelect').value = String(state.themeIdx);
         el('settingsRulingSelect').value = String(state.rulingIdx);
@@ -3222,7 +3582,6 @@ document.addEventListener('click',function(event){
             lastTwoFingerY = e.clientY;
             return;
           }
-          try { inkCanvas.setPointerCapture(e.pointerId); } catch (err) {}
           var pt = getCanvasLocalCoords(e.clientX, e.clientY);
           startStrokeAt(pt.x, pt.y);
         });
@@ -3267,6 +3626,13 @@ document.addEventListener('click',function(event){
             isDrawing = false;
             activeLiveStroke = null;
             lastTwoFingerY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+            return;
+          }
+          if (!activeInputType && e.touches.length === 1) {
+            activeInputType = 'touch';
+            var t = e.touches[0];
+            var pt = getCanvasLocalCoords(t.clientX, t.clientY);
+            startStrokeAt(pt.x, pt.y);
           }
         }, { passive: true });
 
@@ -3277,6 +3643,29 @@ document.addEventListener('click',function(event){
             lastTwoFingerY = midY;
             state.scrollY = Math.max(0, state.scrollY + dy);
             redrawCanvas();
+            return;
+          }
+          if (activeInputType === 'touch' && e.touches.length === 1) {
+            var t = e.touches[0];
+            var pt = getCanvasLocalCoords(t.clientX, t.clientY);
+            moveStrokeAt(pt.x, pt.y);
+          }
+        }, { passive: true });
+
+        inkCanvas.addEventListener('touchend', function (e) {
+          if (activeInputType === 'touch') {
+            var t = (e.changedTouches && e.changedTouches[0]) || null;
+            if (t) {
+              var pt = getCanvasLocalCoords(t.clientX, t.clientY);
+              endStrokeAt(pt.x, pt.y);
+            } else {
+              isDrawing = false;
+              activeLiveStroke = null;
+            }
+            activeInputType = null;
+          }
+          if (e.touches.length < 2) {
+            isTwoFingerPan = false;
           }
         }, { passive: true });
 
@@ -3398,6 +3787,16 @@ document.addEventListener('click',function(event){
         el('btnFontCycle').addEventListener('click', function () {
           state.fontIdx = (state.fontIdx + 1) % FONTS.length;
           el('btnFontCycle').textContent = FONTS[state.fontIdx].label;
+          saveState();
+        });
+
+        el('btnRulingCycle').addEventListener('click', function () {
+          state.rulingIdx = (state.rulingIdx + 1) % RULINGS.length;
+          el('btnRulingCycle').textContent = '📏 ' + RULINGS[state.rulingIdx].name;
+          el('settingsRulingSelect').value = String(state.rulingIdx);
+          syncInlineGroupLayouts();
+          syncInlinePhotoLayouts();
+          redrawCanvas();
           saveState();
         });
 
@@ -3662,6 +4061,7 @@ document.addEventListener('click',function(event){
         });
         el('settingsRulingSelect').addEventListener('change', function (e) {
           state.rulingIdx = parseInt(e.target.value, 10) || 0;
+          el('btnRulingCycle').textContent = '📏 ' + RULINGS[state.rulingIdx].name;
           syncInlineGroupLayouts();
           syncInlinePhotoLayouts();
           redrawCanvas();
