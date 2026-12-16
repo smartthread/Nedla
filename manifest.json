@@ -1,16 +1,18 @@
-{
-  "name": "Nedla Notes - Hybrid A4",
-  "short_name": "Nedla Notes",
-  "start_url": "./Index.html",
-  "display": "standalone",
-  "background_color": "#fff9d6",
-  "theme_color": "#dceafa",
-  "icons": [
-    {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%231a73e8'/%3E%3Crect x='96' y='72' width='320' height='368' rx='28' fill='%23fff9d6'/%3E%3Ctext x='256' y='280' font-family='sans-serif' font-size='84' font-weight='bold' fill='%231e293b' text-anchor='middle'%3ENedla%3C/text%3E%3C/svg%3E",
-      "sizes": "512x512",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
-}
+   {
+     "name": "Nedla Notes - Hybrid A4",
+     "short_name": "Nedla Notes",
+     "start_url": "/Nedla/index.html",
+     "scope": "/Nedla/",
+     "display": "standalone",
+     "background_color": "#fff9d6",
+     "theme_color": "#dceafa",
+     "icons": [
+       {
+         "src": "https://cdn-icons-png.flaticon.com/512/3209/3209265.png",
+         "sizes": "512x512",
+         "type": "image/png",
+         "purpose": "any maskable"
+       }
+     ]
+   }
+   
