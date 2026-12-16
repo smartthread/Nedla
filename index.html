@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" style="--paper-bg: #e6f2ff;"><head><script>(function(){
+<html lang="en" style="--paper-bg: #fff9d6;"><head><script>(function(){
 function slug(s){
   try{return s.trim().toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu,'').replace(/\s+/g,'-');}
   catch(e){return s.trim().toLowerCase().replace(/[^a-z0-9\s_-]/g,'').replace(/\s+/g,'-');}
@@ -173,7 +173,6 @@ document.addEventListener('click',function(event){
       background: var(--paper-bg);
     }
 
-    /* COMPACT SINGLE TOP HEADER BAR (SAVES 44px OF VERTICAL HEIGHT!) */
     .top-header {
       flex: 0 0 38px;
       height: 38px;
@@ -292,7 +291,6 @@ document.addEventListener('click',function(event){
       flex-shrink: 0;
     }
 
-    /* OPTIONAL PHOTO BACKGROUND OPACITY BAR */
     .photo-bg-bar {
       flex: 0 0 32px;
       height: 32px;
@@ -332,7 +330,6 @@ document.addEventListener('click',function(event){
       cursor: pointer;
     }
 
-    /* OPTIONAL FREE TEXT TYPE BAR */
     .type-entry-bar {
       flex: 0 0 38px;
       height: 38px;
@@ -363,7 +360,6 @@ document.addEventListener('click',function(event){
       user-select: text;
     }
 
-    /* EDGE-TO-EDGE MAXIMIZED A4 PAPER STAGE */
     .paper-viewport {
       position: relative;
       flex: 1 1 auto;
@@ -454,7 +450,6 @@ document.addEventListener('click',function(event){
       cursor: pointer;
     }
 
-    /* FLOATING EXIT FOCUS BUTTON WHEN IN MAX WRITING MODE */
     .exit-focus-fab {
       position: fixed;
       bottom: 12px;
@@ -476,7 +471,6 @@ document.addEventListener('click',function(event){
       display: none !important;
     }
 
-    /* FLOATING POPOVER MENUS ON CANVAS */
     .floating-action-pill {
       position: absolute;
       background: #1e293b;
@@ -517,7 +511,6 @@ document.addEventListener('click',function(event){
       background: #b91c1c;
     }
 
-    /* SLIM COMPACT BOTTOM DOCKED TOOL BARS */
     .bottom-dock {
       flex: 0 0 auto;
       background: #f8fafd;
@@ -609,7 +602,6 @@ document.addEventListener('click',function(event){
       flex-shrink: 0;
     }
 
-    /* COLOR POPOVER */
     .color-popover {
       position: fixed;
       bottom: 76px;
@@ -644,7 +636,6 @@ document.addEventListener('click',function(event){
       transform: scale(1.1);
     }
 
-    /* LEFT SIDE DRAWER & DIRECTORY TREE */
     .drawer-backdrop {
       position: fixed;
       inset: 0;
@@ -763,7 +754,6 @@ document.addEventListener('click',function(event){
       color: #dc2626;
     }
 
-    /* SETTINGS & OCR MODALS */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -808,7 +798,6 @@ document.addEventListener('click',function(event){
       font-size: 12px;
     }
 
-    /* FULL-SCREEN BLOW-UP PICTURE MARKUP EDITOR */
     .blowup-modal {
       position: fixed;
       inset: 0;
@@ -910,7 +899,6 @@ document.addEventListener('click',function(event){
 </head>
 <body>
   <div class="app-shell" id="appShell">
-    <!-- SINGLE COMPACT TOP BAR (SAVES 44px OF VERTICAL HEIGHT!) -->
     <header class="top-header">
       <div class="header-left">
         <button type="button" class="icon-btn" id="btnOpenDrawer" aria-label="Open Folders and Notes">☰</button>
@@ -919,8 +907,8 @@ document.addEventListener('click',function(event){
       </div>
       <div class="header-right">
         <button type="button" class="pill-select-btn" id="btnPaperTheme" title="Paper Color">
-          <span class="theme-dot" id="themeDot" style="background: rgb(230, 242, 255);"></span>
-          <span id="themeLabel">Blue</span>
+          <span class="theme-dot" id="themeDot" style="background:#fff9d6;"></span>
+          <span id="themeLabel">Yellow</span>
           <span>▾</span>
         </button>
         <button type="button" class="icon-btn" id="btnToggleFocus" title="Maximize Writing Space" aria-label="Maximize Writing Space">⛶</button>
@@ -928,7 +916,6 @@ document.addEventListener('click',function(event){
       </div>
     </header>
 
-    <!-- OPTIONAL GOOGLE PHOTOS BACKGROUND OPACITY BAR -->
     <div class="photo-bg-bar hidden" id="photoBgBar">
       <span>BG Opacity:</span>
       <input type="range" id="bgOpacitySlider" min="0" max="100" value="35">
@@ -937,17 +924,15 @@ document.addEventListener('click',function(event){
       <button type="button" class="mini-chip-btn" id="btnClearBgPhoto">Clear</button>
     </div>
 
-    <!-- OPTIONAL FREE TEXT ENTRY BAR -->
     <div class="type-entry-bar hidden" id="typeEntryBar">
       <input type="text" class="free-text-input" id="freeTextInput" placeholder="Type text to insert at cursor...">
       <button type="button" class="mini-chip-btn" id="btnInsertFreeText" style="background:#1a73e8;color:#fff;border-color:#1a73e8;height:28px;">Insert</button>
     </div>
 
-    <!-- MAXIMIZED EDGE-TO-EDGE A4 PAPER VIEWPORT -->
     <main class="paper-viewport" id="paperViewport">
-      <div class="a4-sheet" id="a4Sheet" style="background: rgb(230, 242, 255);">
+      <div class="a4-sheet" id="a4Sheet" style="background: rgb(255, 249, 214);">
         <div class="paper-photo-layer" id="paperPhotoLayer" style="background-image: none;"></div>
-        <div class="paper-grain-layer" id="paperGrainLayer" style="background-image: url(&quot;data:image/png;base64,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&quot;);"></div>
+        <div class="paper-grain-layer" id="paperGrainLayer" style="background-image: url(&quot;data:image/png;base64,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&quot;);"></div>
         <canvas id="behindCanvas" width="704" height="498"></canvas>
         <canvas id="inkCanvas" width="704" height="498"></canvas>
 
@@ -956,7 +941,6 @@ document.addEventListener('click',function(event){
           <button type="button" class="scroll-top-mini" id="btnScrollTop">↑ Top</button>
         </div>
 
-        <!-- RUBBERBAND LASSO POPUP -->
         <div class="floating-action-pill hidden" id="lassoPopup">
           <button type="button" class="float-btn active" id="btnLassoGroupInline">📌 Group Inline (1:1)</button>
           <button type="button" class="float-btn" id="btnLassoUngroup">✂ Ungroup</button>
@@ -964,8 +948,7 @@ document.addEventListener('click',function(event){
           <button type="button" class="float-btn" id="btnLassoCancel">✕</button>
         </div>
 
-        <!-- LONG-PRESS PICTURE LAYER POPUP -->
-        <div class="floating-action-pill hidden" id="picLayerPopup">
+        <div class="floating-action-pill hidden" id="picLayerPopup" style="left: 99.2px; top: 141.2px;">
           <button type="button" class="float-btn" id="btnPicInline">In line with text</button>
           <button type="button" class="float-btn" id="btnPicFront">In front of text</button>
           <button type="button" class="float-btn" id="btnPicBehind">Behind text</button>
@@ -973,7 +956,6 @@ document.addEventListener('click',function(event){
           <button type="button" class="float-btn" id="btnPicPopupClose">✕</button>
         </div>
 
-        <!-- LONG-PRESS WORD OCR POPUP -->
         <div class="floating-action-pill hidden" id="wordPopup">
           <button type="button" class="float-btn active" id="btnWordOcr">🔤 Convert to Text (OCR)</button>
           <button type="button" class="float-btn danger" id="btnWordDelete">🗑 Delete Word</button>
@@ -982,10 +964,8 @@ document.addEventListener('click',function(event){
       </div>
     </main>
 
-    <!-- FLOATING RESTORE TOOLBARS BUTTON (WHEN IN MAX WRITING SPACE MODE) -->
     <button type="button" class="exit-focus-fab hidden" id="btnExitFocus">↙ Show Toolbars</button>
 
-    <!-- SLIM BOTTOM PINNED TOOLBAR -->
     <footer class="bottom-dock">
       <div class="mode-row">
         <button type="button" class="mode-btn active" id="modeWriteBtn">✍️ Write</button>
@@ -1014,15 +994,12 @@ document.addEventListener('click',function(event){
     </footer>
   </div>
 
-  <!-- COLOR SWATCH POPOVER -->
   <div class="color-popover hidden" id="colorPopover"><button type="button" class="swatch-circle active" title="Ink Black" style="background: rgb(17, 24, 39);"></button><button type="button" class="swatch-circle" title="Royal Blue" style="background: rgb(26, 115, 232);"></button><button type="button" class="swatch-circle" title="Crimson Red" style="background: rgb(220, 38, 38);"></button><button type="button" class="swatch-circle" title="Emerald Green" style="background: rgb(22, 163, 74);"></button><button type="button" class="swatch-circle" title="Deep Purple" style="background: rgb(124, 58, 237);"></button><button type="button" class="swatch-circle" title="Amber Highlight" style="background: rgb(245, 158, 11);"></button></div>
 
-  <!-- HIDDEN USER-TRIGGERED FILE INPUTS -->
   <input type="file" id="bgPhotoInput" accept="image/*" style="display:none;">
   <input type="file" id="inlinePicInput" accept="image/*" style="display:none;">
   <input type="file" id="importJsonFileInput" accept=".json,application/json" style="display:none;">
 
-  <!-- LEFT DIRECTORY TREE DRAWER -->
   <div class="drawer-backdrop hidden" id="drawerBackdrop">
     <aside class="side-drawer">
       <div class="drawer-header">
@@ -1049,7 +1026,6 @@ document.addEventListener('click',function(event){
     </aside>
   </div>
 
-  <!-- STEP-BY-STEP VISUAL INSTALL DIAGRAM MODAL -->
   <div class="modal-backdrop hidden" id="installGuideBackdrop">
     <div class="modal-card" style="max-width:410px;max-height:88dvh;overflow-y:auto;">
       <div class="drawer-header">
@@ -1074,16 +1050,15 @@ document.addEventListener('click',function(event){
     </div>
   </div>
 
-  <!-- COPY / MANUAL SAVE FALLBACK MODAL -->
   <div class="modal-backdrop hidden" id="sourceExportBackdrop">
     <div class="modal-card" style="max-width:410px;">
       <div class="drawer-header">
         <span class="drawer-title" id="sourceExportTitle">✅ Copied Full index.html!</span>
         <button type="button" class="icon-btn" id="btnCloseSourceExport">✕</button>
       </div>
-      <p id="sourceExportMsg" style="margin:0;font-size:12px;color:#334155;">Tap <b>Copy All Code</b> below and paste it into your GitHub <code>Index.html</code> (or QuickEdit):</p>
+      <p id="sourceExportMsg" style="margin:0;font-size:12px;color:#334155;">Tap <b>Copy All Code</b> below and paste it into your GitHub <code>index.html</code> (or QuickEdit):</p>
       <textarea id="sourceExportTextarea" style="width:100%;height:140px;font-family:monospace;font-size:11px;border:1px solid #cbd5e1;border-radius:8px;padding:8px;user-select:text;-webkit-user-select:text;"></textarea>
-      <div id="copyStatusBanner" style="display: block; background: rgb(220, 252, 231); color: rgb(22, 101, 52); border: 1px solid rgb(134, 239, 172); border-radius: 8px; padding: 6px 10px; font-size: 12px; font-weight: 600; text-align: center;">✅ Copied (171600 chars)! Paste into GitHub Index.html or QuickEdit.</div>
+      <div id="copyStatusBanner" style="display: block; background: rgb(220, 252, 231); color: rgb(22, 101, 52); border: 1px solid rgb(134, 239, 172); border-radius: 8px; padding: 6px 10px; font-size: 12px; font-weight: 600; text-align: center;">✅ Copied (160727 chars)! Paste into GitHub index.html.</div>
       <div style="display:flex;gap:8px;">
         <button type="button" class="modal-btn primary" id="btnSelectCopySource">📋 Copy All Code</button>
         <button type="button" class="modal-btn" id="btnShareSourceCode">📤 Share / Save</button>
@@ -1092,7 +1067,6 @@ document.addEventListener('click',function(event){
     </div>
   </div>
 
-  <!-- SETTINGS MODAL -->
   <div class="modal-backdrop hidden" id="settingsBackdrop">
     <div class="modal-card">
       <div class="drawer-header">
@@ -1141,7 +1115,6 @@ document.addEventListener('click',function(event){
     </div>
   </div>
 
-  <!-- OCR RESULT MODAL -->
   <div class="modal-backdrop hidden" id="ocrBackdrop">
     <div class="modal-card">
       <div class="drawer-header">
@@ -1157,21 +1130,20 @@ document.addEventListener('click',function(event){
     </div>
   </div>
 
-  <!-- FULL-SCREEN BLOW-UP PICTURE MARKUP EDITOR -->
   <div class="blowup-modal hidden" id="blowupModal">
     <div class="blowup-topbar">
       <span style="font-size:15px;font-weight:700;">🖼 Markup Picture</span>
       <button type="button" class="blowup-close-btn" id="btnCloseBlowup" aria-label="Close Picture Markup">✕</button>
     </div>
     <div class="blowup-stage" id="blowupStage">
-      <canvas id="blowupCanvas"></canvas>
+      <canvas id="blowupCanvas" width="656" height="294" style="width: 328px; height: 147px;"></canvas>
     </div>
     <div class="blowup-toolbar">
       <button type="button" class="bu-btn active" id="buToolPen">🖊 Pen</button>
       <button type="button" class="bu-btn" id="buToolPencil">✏ Pencil</button>
       <button type="button" class="bu-btn" id="buToolHighlighter">🖍 Highlighter</button>
       <button type="button" class="bu-btn" id="buToolColor">
-        <span class="color-swatch-dot" id="buColorDot" style="background:#ef4444;"></span>
+        <span class="color-swatch-dot" id="buColorDot" style="background: rgb(220, 38, 38);"></span>
         <span>Color</span>
       </button>
       <button type="button" class="bu-btn" id="buToolEraser">🧽 Eraser</button>
@@ -1264,7 +1236,7 @@ document.addEventListener('click',function(event){
         return '<!DOCTYPE html>\n' + clone.outerHTML;
       }
 
-      function copyHtmlCodeToClipboard(showConfirmModal) {
+      function copyHtmlCodeToClipboard() {
         var docHtml = getCleanSelfHtml();
         var ta = el('sourceExportTextarea');
         var banner = el('copyStatusBanner');
@@ -1276,7 +1248,7 @@ document.addEventListener('click',function(event){
           banner.style.display = 'block';
           banner.style.background = '#dcfce7';
           banner.style.color = '#166534';
-          banner.textContent = '✅ Copied (' + docHtml.length + ' chars)! Paste into GitHub Index.html or QuickEdit.';
+          banner.textContent = '✅ Copied (' + docHtml.length + ' chars)! Paste into GitHub index.html.';
         }
 
         function onCopyFallback() {
@@ -1332,7 +1304,7 @@ document.addEventListener('click',function(event){
         } catch (e) {}
 
         if (!downloaded) {
-          copyHtmlCodeToClipboard(true);
+          copyHtmlCodeToClipboard();
         }
       }
 
@@ -1539,10 +1511,8 @@ document.addEventListener('click',function(event){
       }
 
       // =========================================================================
-      // PAPER GRAIN & GEOMETRY HELPERS (MAXIMIZED MARGINS)
+      // PAPER GRAIN & GEOMETRY HELPERS
       // =========================================================================
-      var graphitePattern = null;
-
       function buildPaperGrain() {
         var c = document.createElement('canvas');
         c.width = 120;
@@ -1555,21 +1525,6 @@ document.addEventListener('click',function(event){
           g.fillRect(x, y, 1.4, 1.4);
         }
         el('paperGrainLayer').style.backgroundImage = 'url(' + c.toDataURL() + ')';
-
-        var gc = document.createElement('canvas');
-        gc.width = 48;
-        gc.height = 48;
-        var gg = gc.getContext('2d');
-        for (var j = 0; j < 420; j++) {
-          var gx = Math.random() * 48;
-          var gy = Math.random() * 48;
-          gg.fillStyle = Math.random() > 0.35 ? 'rgba(30,41,59,0.72)' : 'rgba(255,255,255,0.45)';
-          gg.fillRect(gx, gy, 1.2, 1.2);
-        }
-        var tempCtx = el('inkCanvas').getContext('2d');
-        if (tempCtx) {
-          graphitePattern = tempCtx.createPattern(gc, 'repeat');
-        }
       }
 
       function getMarginLeft() {
@@ -1582,13 +1537,24 @@ document.addEventListener('click',function(event){
       }
 
       function getLineHeight() {
-        return RULINGS[state.rulingIdx].lineH;
+        return (RULINGS[state.rulingIdx] || RULINGS[0]).lineH;
       }
 
       function ensureLineExists(idx) {
         while (state.lines.length <= idx) {
           state.lines.push([]);
         }
+      }
+
+      function getRowSpanOnLine(rowIdx) {
+        var line = state.lines[rowIdx] || [];
+        var maxSpan = 1;
+        for (var i = 0; i < line.length; i++) {
+          if (line[i] && line[i].rowSpan && line[i].rowSpan > maxSpan) {
+            maxSpan = line[i].rowSpan;
+          }
+        }
+        return maxSpan;
       }
 
       function getTokenWidth(tok, ctx) {
@@ -1666,7 +1632,7 @@ document.addEventListener('click',function(event){
       }
 
       // =========================================================================
-      // DRAWING ENGINE (PAPER, INLINE TOKENS, PICTURES, VECTOR STROKES, CURSOR)
+      // DRAWING ENGINE
       // =========================================================================
       function ensureCanvasSize() {
         var sheet = el('a4Sheet');
@@ -1713,7 +1679,6 @@ document.addEventListener('click',function(event){
         if (pts.length === 1) {
           ctx.lineTo(ox + pts[0].x * sx + 0.5, oy + pts[0].y * sy + 0.5);
         } else if (brushType === 'pen' && pts.length > 2) {
-          // Smooth quadratic Bezier curve interpolation for fluid Pen ink
           for (var i = 1; i < pts.length - 1; i++) {
             var xc = ox + ((pts[i].x + pts[i + 1].x) * 0.5) * sx;
             var yc = oy + ((pts[i].y + pts[i + 1].y) * 0.5) * sy;
@@ -1806,7 +1771,6 @@ document.addEventListener('click',function(event){
         var lineH = ruling.lineH;
         var marginX = getMarginLeft();
 
-        // 1. Draw Paper Rulings
         ctx.save();
         if (ruling.type === 'lined') {
           ctx.strokeStyle = theme.line;
@@ -1845,7 +1809,6 @@ document.addEventListener('click',function(event){
         }
         ctx.restore();
 
-        // 2. Draw Inline Document Lines
         for (var row = 0; row < state.lines.length; row++) {
           var line = state.lines[row];
           if (!line) continue;
@@ -1955,13 +1918,11 @@ document.addEventListener('click',function(event){
           }
         }
 
-        // 3. Draw Freeform 1:1 Sketch Strokes
         for (var sk = 0; sk < state.sketchStrokes.length; sk++) {
           var skSt = state.sketchStrokes[sk];
           drawStyledStroke(ctx, skSt.pts, skSt.color, skSt.brushType, skSt.lineWidth, skSt.alpha, 0, -state.scrollY, 1, 1);
         }
 
-        // 4. Draw "In front of text" Pictures
         for (var fp = 0; fp < state.canvasPictures.length; fp++) {
           var fPic = state.canvasPictures[fp];
           if (fPic.layerMode === 'front') {
@@ -1969,7 +1930,6 @@ document.addEventListener('click',function(event){
           }
         }
 
-        // 5. Draw Pending Write Strokes & Live Active Stroke
         for (var ps = 0; ps < pendingStrokes.length; ps++) {
           var pSt = pendingStrokes[ps];
           drawStyledStroke(ctx, pSt.pts, pSt.color, pSt.brushType, pSt.lineWidth, pSt.alpha, 0, -state.scrollY, 1, 1);
@@ -1978,7 +1938,6 @@ document.addEventListener('click',function(event){
           drawStyledStroke(ctx, activeLiveStroke.pts, activeLiveStroke.color, activeLiveStroke.brushType, activeLiveStroke.lineWidth, activeLiveStroke.alpha, 0, -state.scrollY, 1, 1);
         }
 
-        // 6. Draw Rubberband Lasso Polygon & Selection Box
         if (lassoPolygon.length > 1) {
           ctx.save();
           ctx.strokeStyle = '#1a73e8';
@@ -2005,7 +1964,6 @@ document.addEventListener('click',function(event){
           ctx.restore();
         }
 
-        // 7. Draw Blinking Serif-Capped Landing Cursor
         if (cursorVisible) {
           var cx = getLineCursorX(state.activeLine, state.cursorCol, ctx);
           var cyTop = getTopPad() + state.activeLine * lineH + 5 - state.scrollY;
@@ -2036,7 +1994,7 @@ document.addEventListener('click',function(event){
       }, 540);
 
       // =========================================================================
-      // HANDWRITING AUTO-SHRINK & INLINE TOKEN INSERTION
+      // HANDWRITING AUTO-SHRINK, CONTINUATION & INLINE REFLOW
       // =========================================================================
       var shrinkTimer = null;
 
@@ -2047,13 +2005,26 @@ document.addEventListener('click',function(event){
         line.splice(col, 0, tok);
         state.cursorCol = col + 1;
 
+        var ctx = el('inkCanvas').getContext('2d');
+        var sheetW = el('inkCanvas').clientWidth || 360;
+        var maxRightX = sheetW - 14;
+        var lineEndX = getLineCursorX(state.activeLine, line.length, ctx);
+
         var wordCount = line.filter(function (t) {
           return t.type === 'inkWord' || t.type === 'text' || t.type === 'inlinePhoto' || t.type === 'inlineGroup';
         }).length;
-        if (!tok.blinking && wordCount > state.wordsPerLine && tok.type !== 'inlinePhoto' && tok.type !== 'inlineGroup') {
-          state.activeLine += 1;
+
+        var isContentToken = tok.type === 'inkWord' || tok.type === 'text' || tok.type === 'inlinePhoto' || tok.type === 'inlineGroup';
+        var overflowsRightMargin = isContentToken && line.length > 1 && lineEndX > maxRightX;
+
+        if (!tok.blinking && isContentToken && (overflowsRightMargin || (wordCount > state.wordsPerLine && tok.type !== 'inlinePhoto' && tok.type !== 'inlineGroup'))) {
+          var movedTok = line.splice(col, 1)[0];
+          state.activeLine += getRowSpanOnLine(state.activeLine);
           ensureLineExists(state.activeLine);
-          state.cursorCol = state.lines[state.activeLine].length;
+          var nextLine = state.lines[state.activeLine];
+          var insertAt = (nextLine[0] && nextLine[0].type === 'listPrefix') ? 1 : 0;
+          nextLine.splice(insertAt, 0, movedTok);
+          state.cursorCol = insertAt + 1;
         }
         syncInlineGroupLayouts();
         syncInlinePhotoLayouts();
@@ -2089,7 +2060,6 @@ document.addEventListener('click',function(event){
         var standardH = (getLineHeight() - 11) * fontCfg.scale;
         var maxHeaderH = getLineHeight() - 3;
 
-        // Regularize words in the same sentence to a consistent height unless intentionally written very large (>1.65x standard)
         var targetH = standardH;
         if (rawH > standardH * 1.65) {
           targetH = Math.min(maxHeaderH, standardH * 1.38);
@@ -2124,7 +2094,6 @@ document.addEventListener('click',function(event){
         var targetRow = -1;
         var targetIdx = -1;
 
-        // Search all lines so even if activeLine drifted, we stay locked to the blinking word
         for (var r = state.lines.length - 1; r >= 0; r--) {
           var line = state.lines[r];
           if (!line) continue;
@@ -2155,273 +2124,146 @@ document.addEventListener('click',function(event){
         });
         targetTok.width = offsetX + (newWordTok.width || 10);
         targetTok.height = maxH;
-        // Keep the blinker and cursor locked right at the end of this unfinished word on its own line
         targetTok.blinking = true;
         state.activeLine = targetRow;
         state.cursorCol = targetIdx + 1;
+
+        var ctx = el('inkCanvas').getContext('2d');
+        var sheetW = el('inkCanvas').clientWidth || 360;
+        var wordRightX = getLineCursorX(targetRow, targetIdx + 1, ctx);
+        if (wordRightX > sheetW - 14 && targetIdx > 0) {
+          var curLine = state.lines[targetRow];
+          curLine.splice(targetIdx, 1);
+          var nextRow = targetRow + getRowSpanOnLine(targetRow);
+          ensureLineExists(nextRow);
+          var nextLine = state.lines[nextRow];
+          var insertPos = (nextLine[0] && nextLine[0].type === 'listPrefix') ? 1 : 0;
+          nextLine.splice(insertPos, 0, targetTok);
+          state.activeLine = nextRow;
+          state.cursorCol = insertPos + 1;
+        }
         return true;
       }
 
       function commitPendingHandwriting() {
-        if (!pendingStrokes.length) return;
-        pushUndoSnapshot();
-
-        var newWord = buildInkWordFromPending();
-        if (!newWord) return;
-
-        // If continuing a blinking wrapped word, attach continuously with NO space and keep cursor right after it
-        if (appendStrokesToBlinkingWord(newWord)) {
-          redrawCanvas();
-          saveState();
-          return;
-        }
-
-        clearAllBlinkingWords();
-        lastWrappedWordState = null;
-        insertInlineToken(newWord);
-        // Automatically insert a space when you pause after finishing a word
-        insertInlineToken({ type: 'space' });
-        redrawCanvas();
-        saveState();
-      }
-
-      function wrapLastWordToNextLineLeft() {
         if (shrinkTimer) {
           clearTimeout(shrinkTimer);
           shrinkTimer = null;
         }
+        if (!pendingStrokes.length) return;
         pushUndoSnapshot();
+        var wordTok = buildInkWordFromPending();
+        if (!wordTok) return;
 
-        // Check if we are ALREADY continuing a blinking unfinished word (e.g., writing "cameraderie" across the screen 2–3 times)
-        var existingBlinkingTok = null;
-        var existingBlinkingRow = -1;
-        var existingBlinkingIdx = -1;
-        for (var r = state.lines.length - 1; r >= 0; r--) {
-          var l = state.lines[r];
-          if (!l) continue;
-          for (var c = l.length - 1; c >= 0; c--) {
-            if (l[c] && l[c].type === 'inkWord' && l[c].blinking) {
-              existingBlinkingTok = l[c];
-              existingBlinkingRow = r;
-              existingBlinkingIdx = c;
-              break;
-            }
-          }
-          if (existingBlinkingTok) break;
+        var merged = appendStrokesToBlinkingWord(wordTok);
+        if (!merged) {
+          insertInlineToken(wordTok);
+          insertInlineToken({ type: 'space' });
+        } else if (lastWrappedWordState) {
+          lastWrappedWordState.addedStrokes = true;
         }
+        redrawCanvas();
+        saveState();
+      }
 
-        if (existingBlinkingTok) {
-          // If the user wrote extra letters before double-tapping again, merge them into the word first
-          if (pendingStrokes.length > 0) {
-            var extraPart = buildInkWordFromPending();
-            if (extraPart) {
-              var offX = (existingBlinkingTok.width || 10) + 1.5;
-              var maxH = Math.max(existingBlinkingTok.height || 14, extraPart.height || 14);
-              extraPart.strokes.forEach(function (st) {
-                existingBlinkingTok.strokes.push({
-                  color: st.color,
-                  brushType: st.brushType,
-                  lineWidth: st.lineWidth,
-                  alpha: st.alpha,
-                  pts: st.pts.map(function (p) { return { x: p.x + offX, y: p.y }; })
-                });
-              });
-              existingBlinkingTok.width = offX + (extraPart.width || 10);
-              existingBlinkingTok.height = maxH;
-            }
-          }
-
-          // Slide this unfinished word back to the extreme left of the SAME line (never jumping down a new line!)
-          var sameLine = state.lines[existingBlinkingRow];
-          sameLine.splice(existingBlinkingIdx, 1);
-          var leftInsertPos = (sameLine[0] && sameLine[0].type === 'listPrefix') ? 1 : 0;
-          sameLine.splice(leftInsertPos, 0, existingBlinkingTok);
-          existingBlinkingTok.blinking = true;
-          state.activeLine = existingBlinkingRow;
-          state.cursorCol = leftInsertPos + 1;
-
-          syncInlineGroupLayouts();
-          syncInlinePhotoLayouts();
-          redrawCanvas();
-          saveState();
-          return;
+      function toggleDoubleTapWordWrap() {
+        if (shrinkTimer) {
+          clearTimeout(shrinkTimer);
+          shrinkTimer = null;
         }
-
-        var origLineIdx = state.activeLine;
-        ensureLineExists(origLineIdx);
-        var origLine = state.lines[origLineIdx];
-        var wordToMove = null;
-        var hadTrailingSpace = false;
-
-        if (pendingStrokes.length > 0) {
-          // Only grab the strokes currently being written (never previous words on the line)
-          wordToMove = buildInkWordFromPending();
-        } else {
-          // Strip trailing space if auto-space just fired
-          if (origLine.length > 0 && origLine[origLine.length - 1].type === 'space') {
-            origLine.pop();
-            hadTrailingSpace = true;
-          }
-          // Pop ONLY the single last word token at the end of the line
-          if (origLine.length > 0 && (origLine[origLine.length - 1].type === 'inkWord' || origLine[origLine.length - 1].type === 'text')) {
-            wordToMove = origLine.pop();
-          }
-        }
-
-        clearAllBlinkingWords();
-
-        if (!wordToMove) {
-          state.activeLine = origLineIdx + 1;
-          ensureLineExists(state.activeLine);
-          state.cursorCol = 0;
-          redrawCanvas();
-          saveState();
-          return;
-        }
-
-        wordToMove.blinking = true;
-
-        // Check whether the current line actually reaches near the right edge of the screen
         var ctx = el('inkCanvas').getContext('2d');
         var sheetW = el('inkCanvas').clientWidth || 360;
-        var usedWidth = getMarginLeft() + 6;
-        for (var k = 0; k < origLine.length; k++) {
-          usedWidth += getTokenWidth(origLine[k], ctx);
-        }
-        var projectedEndX = usedWidth + getTokenWidth(wordToMove, ctx);
-        var needsNextLineWrap = projectedEndX >= (sheetW - 44) && origLine.length > 0;
 
-        if (!needsNextLineWrap) {
-          // Keep the word on the SAME line with the rest of the sentence ("testing cameraderie")
-          origLine.push(wordToMove);
-          state.activeLine = origLineIdx;
-          state.cursorCol = origLine.length;
-          lastWrappedWordState = {
-            fromLine: origLineIdx,
-            toLine: origLineIdx,
-            token: wordToMove,
-            hadTrailingSpace: hadTrailingSpace,
-            hasAppendedContinuation: false,
-            stayedOnSameLine: true
-          };
-        } else {
-          // Only wrap to the next line's extreme left when the current line actually reaches the right edge
-          var targetLineIdx = origLineIdx + getRowSpanOnLine(origLineIdx);
-          ensureLineExists(targetLineIdx);
-          var targetLine = state.lines[targetLineIdx];
-
-          var insertPos = (targetLine[0] && targetLine[0].type === 'listPrefix') ? 1 : 0;
-          targetLine.splice(insertPos, 0, wordToMove);
-          state.activeLine = targetLineIdx;
-          state.cursorCol = insertPos + 1;
-
-          lastWrappedWordState = {
-            fromLine: origLineIdx,
-            toLine: targetLineIdx,
-            token: wordToMove,
-            hadTrailingSpace: hadTrailingSpace,
-            hasAppendedContinuation: false,
-            stayedOnSameLine: false
-          };
-        }
-
-        syncInlineGroupLayouts();
-        syncInlinePhotoLayouts();
-        redrawCanvas();
-        saveState();
-      }
-
-      function toggleOffBlinkingWordOrUndoWrap() {
-        var blinkingTok = null;
-        var blinkingRow = -1;
+        // If a word is already blinking, double-tap toggles it OFF
         for (var r = state.lines.length - 1; r >= 0; r--) {
-          var l = state.lines[r];
-          if (!l) continue;
-          for (var c = l.length - 1; c >= 0; c--) {
-            if (l[c] && l[c].type === 'inkWord' && l[c].blinking) {
-              blinkingTok = l[c];
-              blinkingRow = r;
-              break;
-            }
-          }
-          if (blinkingTok) break;
-        }
-        if (!blinkingTok) return false;
-
-        // If pending strokes exist, merge them into the word before toggling off
-        if (pendingStrokes.length > 0) {
-          var extraPart = buildInkWordFromPending();
-          if (extraPart) {
-            var offX = (blinkingTok.width || 10) + 1.5;
-            var maxH = Math.max(blinkingTok.height || 14, extraPart.height || 14);
-            extraPart.strokes.forEach(function (st) {
-              blinkingTok.strokes.push({
-                color: st.color,
-                brushType: st.brushType,
-                lineWidth: st.lineWidth,
-                alpha: st.alpha,
-                pts: st.pts.map(function (p) { return { x: p.x + offX, y: p.y }; })
-              });
-            });
-            blinkingTok.width = offX + (extraPart.width || 10);
-            blinkingTok.height = maxH;
-            if (lastWrappedWordState) lastWrappedWordState.hasAppendedContinuation = true;
-          }
-        }
-
-        // If the wrap moved to a new line and was accidental (no continuation added yet), pull it back to the previous line
-        if (lastWrappedWordState && !lastWrappedWordState.stayedOnSameLine && lastWrappedWordState.token === blinkingTok && !lastWrappedWordState.hasAppendedContinuation) {
-          var info = lastWrappedWordState;
-          lastWrappedWordState = null;
-          var toLine = state.lines[info.toLine];
-          if (toLine) {
-            var idx = toLine.indexOf(info.token);
-            if (idx !== -1) {
-              pushUndoSnapshot();
-              toLine.splice(idx, 1);
-              delete info.token.blinking;
-              ensureLineExists(info.fromLine);
-              var fromLine = state.lines[info.fromLine];
-              fromLine.push(info.token);
-              if (info.hadTrailingSpace) {
-                fromLine.push({ type: 'space' });
+          var line = state.lines[r];
+          if (!line) continue;
+          for (var c = line.length - 1; c >= 0; c--) {
+            if (line[c] && line[c].type === 'inkWord' && line[c].blinking) {
+              var activeTok = line[c];
+              delete activeTok.blinking;
+              if (lastWrappedWordState && !lastWrappedWordState.addedStrokes && lastWrappedWordState.fromRow !== r) {
+                line.splice(c, 1);
+                ensureLineExists(lastWrappedWordState.fromRow);
+                var origLine = state.lines[lastWrappedWordState.fromRow];
+                var restoreCol = Math.min(lastWrappedWordState.fromCol, origLine.length);
+                origLine.splice(restoreCol, 0, activeTok);
+                state.activeLine = lastWrappedWordState.fromRow;
+                state.cursorCol = restoreCol + 1;
+                insertInlineToken({ type: 'space' });
+              } else {
+                state.activeLine = r;
+                state.cursorCol = c + 1;
+                insertInlineToken({ type: 'space' });
               }
-              state.activeLine = info.fromLine;
-              state.cursorCol = fromLine.length;
-              if (toLine.length === 0 && info.toLine === state.lines.length - 1 && info.toLine > info.fromLine) {
-                state.lines.splice(info.toLine, 1);
-              }
-              syncInlineGroupLayouts();
-              syncInlinePhotoLayouts();
+              lastWrappedWordState = null;
               redrawCanvas();
               saveState();
-              return true;
+              return;
             }
           }
         }
 
-        // Otherwise, toggle the blinking lasso OFF and finish the completed word with a space
-        pushUndoSnapshot();
+        // Otherwise, if there are unshrunk strokes right now, shrink them immediately
+        if (pendingStrokes.length > 0) {
+          pushUndoSnapshot();
+          var freshTok = buildInkWordFromPending();
+          if (freshTok) {
+            insertInlineToken(freshTok);
+          }
+        }
+
+        // Find the last inkWord on the active line and turn ON its blinking lasso
+        ensureLineExists(state.activeLine);
+        var curLine = state.lines[state.activeLine];
+        // Remove trailing space if present right after the last word
+        if (curLine.length > 0 && curLine[curLine.length - 1].type === 'space') {
+          curLine.pop();
+        }
+        var wordIdx = -1;
+        for (var i = curLine.length - 1; i >= 0; i--) {
+          if (curLine[i] && curLine[i].type === 'inkWord') {
+            wordIdx = i;
+            break;
+          }
+        }
+        if (wordIdx === -1) return;
+
+        var targetWord = curLine[wordIdx];
         clearAllBlinkingWords();
-        lastWrappedWordState = null;
-        ensureLineExists(blinkingRow);
-        var curLine = state.lines[blinkingRow];
-        var tokIdx = curLine.indexOf(blinkingTok);
-        state.activeLine = blinkingRow;
-        state.cursorCol = tokIdx !== -1 ? tokIdx + 1 : curLine.length;
-        insertInlineToken({ type: 'space' });
+        targetWord.blinking = true;
+
+        var wordRightX = getLineCursorX(state.activeLine, wordIdx + 1, ctx);
+        var nearRightEdge = wordRightX > sheetW - 56;
+
+        if (nearRightEdge && wordIdx > 0) {
+          lastWrappedWordState = {
+            fromRow: state.activeLine,
+            fromCol: wordIdx,
+            addedStrokes: false
+          };
+          curLine.splice(wordIdx, 1);
+          state.activeLine += getRowSpanOnLine(state.activeLine);
+          ensureLineExists(state.activeLine);
+          var nextLine = state.lines[state.activeLine];
+          var insPos = (nextLine[0] && nextLine[0].type === 'listPrefix') ? 1 : 0;
+          nextLine.splice(insPos, 0, targetWord);
+          state.cursorCol = insPos + 1;
+        } else {
+          lastWrappedWordState = {
+            fromRow: state.activeLine,
+            fromCol: wordIdx,
+            addedStrokes: false
+          };
+          state.cursorCol = wordIdx + 1;
+        }
+
         redrawCanvas();
         saveState();
-        return true;
-      }
-
-      function scheduleHandwritingShrink() {
-        if (shrinkTimer) clearTimeout(shrinkTimer);
-        shrinkTimer = setTimeout(commitPendingHandwriting, state.delayMs);
       }
 
       // =========================================================================
-      // KEYBOARD / ACTION BAR OPERATIONS (SPACE, ENTER, BACKSPACE, LISTS)
+      // TOOLBAR ACTIONS (SPACE, ENTER, BACKSPACE, LISTS, PHOTOS)
       // =========================================================================
       function handleSpace() {
         commitPendingHandwriting();
@@ -2433,55 +2275,36 @@ document.addEventListener('click',function(event){
         saveState();
       }
 
-      function getRowSpanOnLine(lineIdx) {
-        var line = state.lines[lineIdx] || [];
-        var maxSpan = 1;
-        for (var i = 0; i < line.length; i++) {
-          if (line[i].rowSpan && line[i].rowSpan > maxSpan) {
-            maxSpan = line[i].rowSpan;
-          }
-        }
-        return maxSpan;
-      }
-
       function handleEnter() {
         commitPendingHandwriting();
         clearAllBlinkingWords();
         lastWrappedWordState = null;
         pushUndoSnapshot();
+
+        var prevLine = state.lines[state.activeLine] || [];
+        var prevPrefix = (prevLine[0] && prevLine[0].type === 'listPrefix') ? prevLine[0] : null;
+        var span = getRowSpanOnLine(state.activeLine);
+
+        state.activeLine += span;
         ensureLineExists(state.activeLine);
-        var curLine = state.lines[state.activeLine];
-        var prefix = curLine[0] && curLine[0].type === 'listPrefix' ? curLine[0] : null;
+        var newLine = state.lines[state.activeLine];
 
-        if (prefix && curLine.length === 1) {
-          curLine.splice(0, 1);
-          state.cursorCol = 0;
-          redrawCanvas();
-          saveState();
-          return;
-        }
-
-        var tail = curLine.splice(state.cursorCol);
-        var jump = getRowSpanOnLine(state.activeLine);
-        state.activeLine += jump;
-        ensureLineExists(state.activeLine);
-
-        var newLine = [];
-        if (prefix) {
-          if (prefix.listType === 'bullet') {
+        if (prevPrefix && newLine.length === 0) {
+          if (prevPrefix.listType === 'bullet') {
             newLine.push({ type: 'listPrefix', listType: 'bullet' });
-          } else if (prefix.listType === 'tick') {
+          } else if (prevPrefix.listType === 'tick') {
             newLine.push({ type: 'listPrefix', listType: 'tick', checked: false });
-          } else if (prefix.listType === 'number') {
-            newLine.push({ type: 'listPrefix', listType: 'number', num: (prefix.num || 1) + 1 });
+          } else if (prevPrefix.listType === 'number') {
+            newLine.push({ type: 'listPrefix', listType: 'number', num: (prevPrefix.num || 1) + 1 });
           }
         }
-        newLine = newLine.concat(tail);
-        state.lines.splice(state.activeLine, 0, newLine);
-        state.cursorCol = prefix ? 1 : 0;
+        state.cursorCol = newLine.length;
 
-        syncInlineGroupLayouts();
-        syncInlinePhotoLayouts();
+        var viewH = el('inkCanvas').clientHeight || 560;
+        var cursorScreenY = getTopPad() + (state.activeLine + 1) * getLineHeight() - state.scrollY;
+        if (cursorScreenY > viewH - 36) {
+          state.scrollY += getLineHeight() * 2;
+        }
         redrawCanvas();
         saveState();
       }
@@ -2495,17 +2318,14 @@ document.addEventListener('click',function(event){
         pushUndoSnapshot();
         ensureLineExists(state.activeLine);
         var line = state.lines[state.activeLine];
-        if (state.cursorCol > 0) {
-          line.splice(state.cursorCol - 1, 1);
-          state.cursorCol -= 1;
+        if (state.cursorCol > 0 && line.length > 0) {
+          var delIdx = Math.min(state.cursorCol - 1, line.length - 1);
+          line.splice(delIdx, 1);
+          state.cursorCol = delIdx;
         } else if (state.activeLine > 0) {
-          var prevIdx = state.activeLine - 1;
-          var prevLine = state.lines[prevIdx];
-          var joinCol = prevLine.length;
-          state.lines[prevIdx] = prevLine.concat(line);
-          state.lines.splice(state.activeLine, 1);
-          state.activeLine = prevIdx;
-          state.cursorCol = joinCol;
+          state.activeLine -= 1;
+          ensureLineExists(state.activeLine);
+          state.cursorCol = state.lines[state.activeLine].length;
         }
         syncInlineGroupLayouts();
         syncInlinePhotoLayouts();
@@ -2533,245 +2353,20 @@ document.addEventListener('click',function(event){
         saveState();
       }
 
-      // =========================================================================
-      // RUBBERBAND LASSO SELECTION & LOSSLESS 1:1 INLINE GROUPING AT CURSOR
-      // =========================================================================
-      function pointInPolygon(pt, poly) {
-        var inside = false;
-        for (var i = 0, j = poly.length - 1; i < poly.length; j = i++) {
-          var xi = poly[i].x, yi = poly[i].y;
-          var xj = poly[j].x, yj = poly[j].y;
-          var intersect = ((yi > pt.y) !== (yj > pt.y)) &&
-            (pt.x < (xj - xi) * (pt.y - yi) / ((yj - yi) || 0.0001) + xi);
-          if (intersect) inside = !inside;
-        }
-        return inside;
-      }
-
-      function evaluateLassoSelection() {
-        if (lassoPolygon.length < 3) {
-          lassoPolygon = [];
-          redrawCanvas();
-          return;
-        }
-        var pickedStrokes = [];
-        var pickedPics = [];
-        var pickedGroupTokens = [];
-        var minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
-
-        for (var i = 0; i < state.sketchStrokes.length; i++) {
-          var st = state.sketchStrokes[i];
-          var hit = st.pts.some(function (p) { return pointInPolygon(p, lassoPolygon); });
-          if (hit) {
-            pickedStrokes.push(i);
-            st.pts.forEach(function (p) {
-              if (p.x < minX) minX = p.x;
-              if (p.y < minY) minY = p.y;
-              if (p.x > maxX) maxX = p.x;
-              if (p.y > maxY) maxY = p.y;
-            });
-          }
-        }
-
-        for (var j = 0; j < state.canvasPictures.length; j++) {
-          var pic = state.canvasPictures[j];
-          var cx = pic.x + (pic.width || 100) / 2;
-          var cy = pic.y + (pic.height || 100) / 2;
-          if (pointInPolygon({ x: cx, y: cy }, lassoPolygon) || pointInPolygon({ x: pic.x, y: pic.y }, lassoPolygon)) {
-            pickedPics.push(j);
-            minX = Math.min(minX, pic.x);
-            minY = Math.min(minY, pic.y);
-            maxX = Math.max(maxX, pic.x + (pic.width || 100));
-            maxY = Math.max(maxY, pic.y + (pic.height || 100));
-          }
-        }
-
-        for (var r = 0; r < state.lines.length; r++) {
-          var line = state.lines[r];
-          for (var c = 0; c < line.length; c++) {
-            var tok = line[c];
-            if (tok.type === 'inlineGroup') {
-              var gx = (tok.worldX || 60) + (tok.width || 80) / 2;
-              var gy = (tok.worldY || 60) + (tok.height || 80) / 2;
-              if (pointInPolygon({ x: gx, y: gy }, lassoPolygon)) {
-                pickedGroupTokens.push({ row: r, col: c });
-                minX = Math.min(minX, tok.worldX || 60);
-                minY = Math.min(minY, tok.worldY || 60);
-                maxX = Math.max(maxX, (tok.worldX || 60) + (tok.width || 80));
-                maxY = Math.max(maxY, (tok.worldY || 60) + (tok.height || 80));
-              }
-            }
-          }
-        }
-
-        lassoPolygon = [];
-        if (!pickedStrokes.length && !pickedPics.length && !pickedGroupTokens.length) {
-          selectedLassoItems = null;
-          el('lassoPopup').classList.add('hidden');
-          redrawCanvas();
-          return;
-        }
-
-        selectedLassoItems = {
-          strokeIndices: pickedStrokes,
-          picIndices: pickedPics,
-          groupTokens: pickedGroupTokens,
-          bounds: { minX: minX, minY: minY, maxX: maxX, maxY: maxY }
-        };
-
-        var pop = el('lassoPopup');
-        pop.style.left = Math.max(10, Math.min(minX, (el('a4Sheet').clientWidth || 320) - 240)) + 'px';
-        pop.style.top = Math.max(12, minY - state.scrollY - 46) + 'px';
-        pop.classList.remove('hidden');
-        redrawCanvas();
-      }
-
-      function groupLassoSelectionInline() {
-        if (!selectedLassoItems) return;
-        var sIdx = selectedLassoItems.strokeIndices;
-        var pIdx = selectedLassoItems.picIndices;
-        if (!sIdx.length && !pIdx.length) {
-          el('lassoPopup').classList.add('hidden');
-          selectedLassoItems = null;
-          redrawCanvas();
-          return;
-        }
-
-        pushUndoSnapshot();
-        var b = selectedLassoItems.bounds;
-        var groupW = Math.max(16, b.maxX - b.minX);
-        var groupH = Math.max(16, b.maxY - b.minY);
-
-        var relStrokes = sIdx.map(function (idx) {
-          var orig = state.sketchStrokes[idx];
-          return {
-            color: orig.color,
-            brushType: orig.brushType,
-            lineWidth: orig.lineWidth,
-            alpha: orig.alpha,
-            pts: orig.pts.map(function (p) {
-              return { x: p.x - b.minX, y: p.y - b.minY };
-            })
-          };
-        });
-
-        var relPics = pIdx.map(function (idx) {
-          var origP = state.canvasPictures[idx];
-          return {
-            dataUrl: origP.dataUrl,
-            width: origP.width,
-            height: origP.height,
-            relX: origP.x - b.minX,
-            relY: origP.y - b.minY,
-            markups: origP.markups ? JSON.parse(JSON.stringify(origP.markups)) : []
-          };
-        });
-
-        sIdx.slice().sort(function (a, b2) { return b2 - a; }).forEach(function (idx) {
-          state.sketchStrokes.splice(idx, 1);
-        });
-        pIdx.slice().sort(function (a, b2) { return b2 - a; }).forEach(function (idx) {
-          state.canvasPictures.splice(idx, 1);
-        });
-
-        insertInlineToken({
-          type: 'inlineGroup',
-          width: groupW,
-          height: groupH,
-          strokes: relStrokes,
-          pictures: relPics
-        });
-
-        selectedLassoItems = null;
-        el('lassoPopup').classList.add('hidden');
-        redrawCanvas();
-        saveState();
-      }
-
-      function ungroupLassoSelection() {
-        if (!selectedLassoItems || !selectedLassoItems.groupTokens.length) return;
-        pushUndoSnapshot();
-        var item = selectedLassoItems.groupTokens[0];
-        var line = state.lines[item.row];
-        var tok = line && line[item.col];
-        if (tok && tok.type === 'inlineGroup') {
-          var ox = tok.worldX || getMarginLeft() + 10;
-          var oy = tok.worldY || getTopPad() + 10;
-          if (Array.isArray(tok.strokes)) {
-            tok.strokes.forEach(function (st) {
-              state.sketchStrokes.push({
-                color: st.color,
-                brushType: st.brushType,
-                lineWidth: st.lineWidth,
-                alpha: st.alpha,
-                pts: st.pts.map(function (p) { return { x: p.x + ox, y: p.y + oy }; })
-              });
-            });
-          }
-          if (Array.isArray(tok.pictures)) {
-            tok.pictures.forEach(function (gp) {
-              state.canvasPictures.push({
-                id: 'pic_' + Date.now() + '_' + Math.random(),
-                layerMode: 'front',
-                dataUrl: gp.dataUrl,
-                width: gp.width,
-                height: gp.height,
-                x: ox + (gp.relX || 0),
-                y: oy + (gp.relY || 0),
-                markups: gp.markups || []
-              });
-            });
-          }
-          line.splice(item.col, 1);
-          state.cursorCol = Math.min(state.cursorCol, line.length);
-        }
-        selectedLassoItems = null;
-        el('lassoPopup').classList.add('hidden');
-        syncInlineGroupLayouts();
-        syncInlinePhotoLayouts();
-        redrawCanvas();
-        saveState();
-      }
-
-      function deleteLassoSelection() {
-        if (!selectedLassoItems) return;
-        pushUndoSnapshot();
-        selectedLassoItems.strokeIndices.slice().sort(function (a, b) { return b - a; }).forEach(function (idx) {
-          state.sketchStrokes.splice(idx, 1);
-        });
-        selectedLassoItems.picIndices.slice().sort(function (a, b) { return b - a; }).forEach(function (idx) {
-          state.canvasPictures.splice(idx, 1);
-        });
-        selectedLassoItems.groupTokens.slice().sort(function (a, b) { return b.col - a.col; }).forEach(function (gt) {
-          if (state.lines[gt.row]) state.lines[gt.row].splice(gt.col, 1);
-        });
-        selectedLassoItems = null;
-        el('lassoPopup').classList.add('hidden');
-        syncInlineGroupLayouts();
-        syncInlinePhotoLayouts();
-        redrawCanvas();
-        saveState();
-      }
-
-      // =========================================================================
-      // PICTURE INSERTION, HIT-TESTING, LAYERING & FULL-SCREEN MARKUP EDITOR
-      // =========================================================================
       function insertPhotoInlineFromFile(file) {
-        if (!file) return;
         var reader = new FileReader();
         reader.onload = function (ev) {
           var dataUrl = ev.target.result;
           var img = new Image();
           img.onload = function () {
             pushUndoSnapshot();
-            var maxW = Math.min(220, (el('a4Sheet').clientWidth || 340) - getMarginLeft() - 32);
-            var ratio = img.naturalHeight / Math.max(1, img.naturalWidth);
-            var w = Math.min(maxW, img.naturalWidth || 180);
+            var sheetW = el('inkCanvas').clientWidth || 360;
+            var maxW = Math.min(180, sheetW - getMarginLeft() - 30);
+            var ratio = (img.naturalHeight || 1) / Math.max(1, img.naturalWidth || 1);
+            var w = Math.max(90, maxW);
             var h = Math.round(w * ratio);
-
             insertInlineToken({
               type: 'inlinePhoto',
-              id: 'pic_' + Date.now(),
               dataUrl: dataUrl,
               width: w,
               height: h,
@@ -2785,49 +2380,308 @@ document.addEventListener('click',function(event){
         reader.readAsDataURL(file);
       }
 
-      function hitTestPictureAt(worldX, worldY) {
-        for (var i = state.canvasPictures.length - 1; i >= 0; i--) {
-          var fp = state.canvasPictures[i];
-          if (fp.layerMode === 'front') {
-            if (worldX >= fp.x && worldX <= fp.x + fp.width && worldY >= fp.y && worldY <= fp.y + fp.height) {
-              return { kind: 'floating', index: i, pic: fp };
-            }
+      function setPictureLayerMode(mode) {
+        if (!selectedPicRef) return;
+        pushUndoSnapshot();
+        var picObj = null;
+        if (selectedPicRef.kind === 'inline') {
+          picObj = state.lines[selectedPicRef.row][selectedPicRef.col];
+          if (mode === 'inline') {
+            el('picLayerPopup').classList.add('hidden');
+            return;
+          }
+          state.lines[selectedPicRef.row].splice(selectedPicRef.col, 1);
+          state.canvasPictures.push({
+            dataUrl: picObj.dataUrl,
+            x: picObj.worldX || (getMarginLeft() + 10),
+            y: picObj.worldY || (getTopPad() + selectedPicRef.row * getLineHeight()),
+            width: picObj.width,
+            height: picObj.height,
+            layerMode: mode,
+            markups: picObj.markups || []
+          });
+        } else {
+          picObj = state.canvasPictures[selectedPicRef.index];
+          if (mode === 'inline') {
+            state.canvasPictures.splice(selectedPicRef.index, 1);
+            insertInlineToken({
+              type: 'inlinePhoto',
+              dataUrl: picObj.dataUrl,
+              width: picObj.width,
+              height: picObj.height,
+              markups: picObj.markups || []
+            });
+          } else {
+            picObj.layerMode = mode;
           }
         }
+        selectedPicRef = null;
+        el('picLayerPopup').classList.add('hidden');
+        syncInlinePhotoLayouts();
+        redrawCanvas();
+        saveState();
+      }
+
+      // =========================================================================
+      // LASSO & HIT TESTING
+      // =========================================================================
+      function pointInPolygon(pt, poly) {
+        var inside = false;
+        for (var i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+          var xi = poly[i].x, yi = poly[i].y;
+          var xj = poly[j].x, yj = poly[j].y;
+          var intersect = ((yi > pt.y) !== (yj > pt.y)) &&
+            (pt.x < (xj - xi) * (pt.y - yi) / ((yj - yi) || 0.0001) + xi);
+          if (intersect) inside = !inside;
+        }
+        return inside;
+      }
+
+      function finalizeLassoSelection() {
+        if (lassoPolygon.length < 3) {
+          lassoPolygon = [];
+          redrawCanvas();
+          return;
+        }
+        var ctx = el('inkCanvas').getContext('2d');
         var lineH = getLineHeight();
+        var marginX = getMarginLeft();
+        var hitSketchIndices = [];
+        var hitPicIndices = [];
+        var hitInlineTokens = [];
+        var minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+
+        function expandBounds(x1, y1, x2, y2) {
+          if (x1 < minX) minX = x1;
+          if (y1 < minY) minY = y1;
+          if (x2 > maxX) maxX = x2;
+          if (y2 > maxY) maxY = y2;
+        }
+
+        state.sketchStrokes.forEach(function (st, idx) {
+          var hit = st.pts.some(function (p) { return pointInPolygon(p, lassoPolygon); });
+          if (hit) {
+            hitSketchIndices.push(idx);
+            st.pts.forEach(function (p) { expandBounds(p.x, p.y, p.x, p.y); });
+          }
+        });
+
+        state.canvasPictures.forEach(function (pic, idx) {
+          var cx = pic.x + (pic.width || 120) / 2;
+          var cy = pic.y + (pic.height || 120) / 2;
+          if (pointInPolygon({ x: cx, y: cy }, lassoPolygon)) {
+            hitPicIndices.push(idx);
+            expandBounds(pic.x, pic.y, pic.x + (pic.width || 120), pic.y + (pic.height || 120));
+          }
+        });
+
         for (var r = 0; r < state.lines.length; r++) {
           var line = state.lines[r];
+          var curX = marginX + 6;
+          var rowTop = getTopPad() + r * lineH;
+          for (var c = 0; c < line.length; c++) {
+            var tok = line[c];
+            var tokW = getTokenWidth(tok, ctx);
+            if (tok.type === 'inkWord' || tok.type === 'text' || tok.type === 'inlinePhoto' || tok.type === 'inlineGroup') {
+              var center = { x: curX + tokW / 2, y: rowTop + lineH / 2 };
+              if (pointInPolygon(center, lassoPolygon)) {
+                hitInlineTokens.push({ row: r, col: c });
+                expandBounds(curX, rowTop, curX + tokW, rowTop + (tok.height || lineH));
+              }
+            }
+            curX += tokW;
+          }
+        }
+
+        lassoPolygon = [];
+        if (!hitSketchIndices.length && !hitPicIndices.length && !hitInlineTokens.length) {
+          selectedLassoItems = null;
+          el('lassoPopup').classList.add('hidden');
+          redrawCanvas();
+          return;
+        }
+
+        selectedLassoItems = {
+          sketchIndices: hitSketchIndices,
+          picIndices: hitPicIndices,
+          inlineTokens: hitInlineTokens,
+          bounds: { minX: minX, minY: minY, maxX: maxX, maxY: maxY }
+        };
+
+        var pop = el('lassoPopup');
+        pop.style.left = Math.max(8, Math.min(minX, (el('inkCanvas').clientWidth || 320) - 240)) + 'px';
+        pop.style.top = Math.max(12, minY - state.scrollY - 44) + 'px';
+        pop.classList.remove('hidden');
+        redrawCanvas();
+      }
+
+      function groupLassoSelectionInline() {
+        if (!selectedLassoItems || !selectedLassoItems.bounds) return;
+        pushUndoSnapshot();
+        var b = selectedLassoItems.bounds;
+        var grpW = Math.max(30, b.maxX - b.minX);
+        var grpH = Math.max(30, b.maxY - b.minY);
+        var grpStrokes = [];
+        var grpPics = [];
+
+        selectedLassoItems.sketchIndices.sort(function (a, c) { return c - a; }).forEach(function (idx) {
+          var st = state.sketchStrokes.splice(idx, 1)[0];
+          grpStrokes.push({
+            color: st.color,
+            brushType: st.brushType,
+            lineWidth: st.lineWidth,
+            alpha: st.alpha,
+            pts: st.pts.map(function (p) { return { x: p.x - b.minX, y: p.y - b.minY }; })
+          });
+        });
+
+        selectedLassoItems.picIndices.sort(function (a, c) { return c - a; }).forEach(function (idx) {
+          var pic = state.canvasPictures.splice(idx, 1)[0];
+          grpPics.push({
+            dataUrl: pic.dataUrl,
+            relX: pic.x - b.minX,
+            relY: pic.y - b.minY,
+            width: pic.width,
+            height: pic.height,
+            markups: pic.markups || []
+          });
+        });
+
+        if (grpStrokes.length || grpPics.length) {
+          insertInlineToken({
+            type: 'inlineGroup',
+            width: grpW,
+            height: grpH,
+            strokes: grpStrokes,
+            pictures: grpPics
+          });
+        }
+        selectedLassoItems = null;
+        el('lassoPopup').classList.add('hidden');
+        redrawCanvas();
+        saveState();
+      }
+
+      function ungroupLassoSelection() {
+        if (!selectedLassoItems) return;
+        pushUndoSnapshot();
+        var lineH = getLineHeight();
+        selectedLassoItems.inlineTokens.sort(function (a, b) {
+          return b.row !== a.row ? b.row - a.row : b.col - a.col;
+        }).forEach(function (ref) {
+          var tok = state.lines[ref.row][ref.col];
+          if (tok && tok.type === 'inlineGroup') {
+            var baseX = tok.worldX || (getMarginLeft() + 10);
+            var baseY = tok.worldY || (getTopPad() + ref.row * lineH + 4);
+            (tok.strokes || []).forEach(function (st) {
+              state.sketchStrokes.push({
+                color: st.color,
+                brushType: st.brushType,
+                lineWidth: st.lineWidth,
+                alpha: st.alpha,
+                pts: st.pts.map(function (p) { return { x: p.x + baseX, y: p.y + baseY }; })
+              });
+            });
+            (tok.pictures || []).forEach(function (pic) {
+              state.canvasPictures.push({
+                dataUrl: pic.dataUrl,
+                x: baseX + (pic.relX || 0),
+                y: baseY + (pic.relY || 0),
+                width: pic.width,
+                height: pic.height,
+                layerMode: 'front',
+                markups: pic.markups || []
+              });
+            });
+            state.lines[ref.row].splice(ref.col, 1);
+          }
+        });
+        selectedLassoItems = null;
+        el('lassoPopup').classList.add('hidden');
+        syncInlineGroupLayouts();
+        redrawCanvas();
+        saveState();
+      }
+
+      function deleteLassoSelection() {
+        if (!selectedLassoItems) return;
+        pushUndoSnapshot();
+        selectedLassoItems.sketchIndices.sort(function (a, b) { return b - a; }).forEach(function (idx) {
+          state.sketchStrokes.splice(idx, 1);
+        });
+        selectedLassoItems.picIndices.sort(function (a, b) { return b - a; }).forEach(function (idx) {
+          state.canvasPictures.splice(idx, 1);
+        });
+        selectedLassoItems.inlineTokens.sort(function (a, b) {
+          return b.row !== a.row ? b.row - a.row : b.col - a.col;
+        }).forEach(function (ref) {
+          state.lines[ref.row].splice(ref.col, 1);
+        });
+        selectedLassoItems = null;
+        el('lassoPopup').classList.add('hidden');
+        syncInlineGroupLayouts();
+        syncInlinePhotoLayouts();
+        redrawCanvas();
+        saveState();
+      }
+
+      function hitTestPicture(wx, wy) {
+        for (var i = state.canvasPictures.length - 1; i >= 0; i--) {
+          var p = state.canvasPictures[i];
+          if (wx >= p.x && wx <= p.x + (p.width || 120) && wy >= p.y && wy <= p.y + (p.height || 120)) {
+            return { kind: 'canvas', index: i, pic: p };
+          }
+        }
+        var ctx = el('inkCanvas').getContext('2d');
+        var lineH = getLineHeight();
+        var marginX = getMarginLeft();
+        for (var r = 0; r < state.lines.length; r++) {
+          var line = state.lines[r];
+          var x = marginX + 6;
+          var topY = getTopPad() + r * lineH + 4;
           for (var c = 0; c < line.length; c++) {
             var tok = line[c];
             if (tok.type === 'inlinePhoto') {
-              var px = tok.worldX || (getMarginLeft() + 6);
-              var py = getTopPad() + r * lineH + 4;
-              if (worldX >= px && worldX <= px + tok.width && worldY >= py && worldY <= py + tok.height) {
+              if (wx >= x && wx <= x + (tok.width || 120) && wy >= topY && wy <= topY + (tok.height || 120)) {
                 return { kind: 'inline', row: r, col: c, pic: tok };
               }
             }
-          }
-        }
-        for (var j = state.canvasPictures.length - 1; j >= 0; j--) {
-          var bp = state.canvasPictures[j];
-          if (bp.layerMode === 'behind') {
-            if (worldX >= bp.x && worldX <= bp.x + bp.width && worldY >= bp.y && worldY <= bp.y + bp.height) {
-              return { kind: 'floating', index: j, pic: bp };
-            }
+            x += getTokenWidth(tok, ctx);
           }
         }
         return null;
       }
 
-      function hitTestTickBoxAt(worldX, worldY) {
+      function hitTestInkWord(wx, wy) {
+        var ctx = el('inkCanvas').getContext('2d');
+        var lineH = getLineHeight();
+        var marginX = getMarginLeft();
+        for (var r = 0; r < state.lines.length; r++) {
+          var line = state.lines[r];
+          var x = marginX + 6;
+          var topY = getTopPad() + r * lineH;
+          for (var c = 0; c < line.length; c++) {
+            var tok = line[c];
+            var w = getTokenWidth(tok, ctx);
+            if (tok.type === 'inkWord') {
+              if (wx >= x && wx <= x + w && wy >= topY && wy <= topY + lineH) {
+                return { row: r, col: c, tok: tok };
+              }
+            }
+            x += w;
+          }
+        }
+        return null;
+      }
+
+      function hitTestTickBox(wx, wy) {
         var lineH = getLineHeight();
         var marginX = getMarginLeft();
         for (var r = 0; r < state.lines.length; r++) {
           var line = state.lines[r];
           if (line[0] && line[0].type === 'listPrefix' && line[0].listType === 'tick') {
-            var bx = marginX + 4;
-            var by = getTopPad() + r * lineH + 4;
-            if (worldX >= bx && worldX <= bx + 28 && worldY >= by && worldY <= by + lineH) {
+            var topY = getTopPad() + r * lineH;
+            if (wx >= marginX && wx <= marginX + 34 && wy >= topY && wy <= topY + lineH) {
               return line[0];
             }
           }
@@ -2835,71 +2689,9 @@ document.addEventListener('click',function(event){
         return null;
       }
 
-      function hitTestInkWordAt(worldX, worldY) {
-        var ctx = el('inkCanvas').getContext('2d');
-        var lineH = getLineHeight();
-        var marginX = getMarginLeft();
-        for (var r = 0; r < state.lines.length; r++) {
-          var line = state.lines[r];
-          var curX = marginX + 6;
-          var topY = getTopPad() + r * lineH;
-          for (var c = 0; c < line.length; c++) {
-            var tok = line[c];
-            var w = getTokenWidth(tok, ctx);
-            if (tok.type === 'inkWord' && worldX >= curX && worldX <= curX + w && worldY >= topY && worldY <= topY + lineH) {
-              return { row: r, col: c, tok: tok, x: curX, y: topY };
-            }
-            curX += w;
-          }
-        }
-        return null;
-      }
-
-      function setPictureLayerMode(targetMode) {
-        if (!selectedPicRef) return;
-        pushUndoSnapshot();
-        var pic = selectedPicRef.pic;
-        if (targetMode === 'inline') {
-          if (selectedPicRef.kind === 'floating') {
-            state.canvasPictures.splice(selectedPicRef.index, 1);
-            insertInlineToken({
-              type: 'inlinePhoto',
-              id: pic.id || ('pic_' + Date.now()),
-              dataUrl: pic.dataUrl,
-              width: pic.width,
-              height: pic.height,
-              markups: pic.markups || []
-            });
-          }
-        } else {
-          if (selectedPicRef.kind === 'inline') {
-            var px = pic.worldX || (getMarginLeft() + 12);
-            var py = pic.worldY || (getTopPad() + state.activeLine * getLineHeight() + 4);
-            state.lines[selectedPicRef.row].splice(selectedPicRef.col, 1);
-            state.cursorCol = Math.min(state.cursorCol, state.lines[selectedPicRef.row].length);
-            state.canvasPictures.push({
-              id: pic.id || ('pic_' + Date.now()),
-              layerMode: targetMode,
-              dataUrl: pic.dataUrl,
-              width: pic.width,
-              height: pic.height,
-              x: px,
-              y: py,
-              markups: pic.markups || []
-            });
-          } else {
-            pic.layerMode = targetMode;
-          }
-        }
-        selectedPicRef = null;
-        el('picLayerPopup').classList.add('hidden');
-        syncInlinePhotoLayouts();
-        syncInlineGroupLayouts();
-        redrawCanvas();
-        saveState();
-      }
-
-      // FULL-SCREEN BLOW-UP PICTURE MARKUP EDITOR
+      // =========================================================================
+      // BLOW-UP PICTURE MARKUP EDITOR
+      // =========================================================================
       var blowupTargetPic = null;
       var buTool = 'pen';
       var buColorIdx = 2;
@@ -2907,17 +2699,6 @@ document.addEventListener('click',function(event){
       var buLassoPts = [];
       var buUndo = [];
       var buRedo = [];
-
-      function openBlowupEditor(picObj) {
-        blowupTargetPic = picObj;
-        if (!Array.isArray(blowupTargetPic.markups)) blowupTargetPic.markups = [];
-        buUndo = [];
-        buRedo = [];
-        buTool = 'pen';
-        updateBlowupToolUI();
-        el('blowupModal').classList.remove('hidden');
-        setTimeout(renderBlowupCanvas, 20);
-      }
 
       function updateBlowupToolUI() {
         ['buToolPen', 'buToolPencil', 'buToolHighlighter', 'buToolEraser', 'buToolLasso'].forEach(function (id) {
@@ -2933,22 +2714,20 @@ document.addEventListener('click',function(event){
 
       function renderBlowupCanvas() {
         if (!blowupTargetPic) return;
-        var stage = el('blowupStage');
         var cv = el('blowupCanvas');
+        var stage = el('blowupStage');
+        var img = getCachedImage(blowupTargetPic.dataUrl);
         var maxW = (stage.clientWidth || 340) - 24;
         var maxH = (stage.clientHeight || 480) - 24;
-        var ratio = (blowupTargetPic.height || 150) / Math.max(1, blowupTargetPic.width || 150);
-
-        var drawW = maxW;
-        var drawH = drawW * ratio;
-        if (drawH > maxH) {
-          drawH = maxH;
-          drawW = drawH / Math.max(0.01, ratio);
-        }
-
+        var natW = (img && img.naturalWidth) || blowupTargetPic.width || 300;
+        var natH = (img && img.naturalHeight) || blowupTargetPic.height || 300;
+        var scale = Math.min(maxW / natW, maxH / natH);
+        var drawW = Math.max(120, Math.round(natW * scale));
+        var drawH = Math.max(120, Math.round(natH * scale));
         var dpr = Math.min(window.devicePixelRatio || 1, 2);
-        cv.style.width = Math.round(drawW) + 'px';
-        cv.style.height = Math.round(drawH) + 'px';
+
+        cv.style.width = drawW + 'px';
+        cv.style.height = drawH + 'px';
         cv.width = Math.round(drawW * dpr);
         cv.height = Math.round(drawH * dpr);
 
@@ -2956,72 +2735,72 @@ document.addEventListener('click',function(event){
         ctx.save();
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         ctx.clearRect(0, 0, drawW, drawH);
-
-        var img = getCachedImage(blowupTargetPic.dataUrl);
         if (img && img.complete && img.naturalWidth > 0) {
           ctx.drawImage(img, 0, 0, drawW, drawH);
         }
-
-        for (var i = 0; i < blowupTargetPic.markups.length; i++) {
-          var mk = blowupTargetPic.markups[i];
+        (blowupTargetPic.markups || []).forEach(function (mk) {
           var pts = mk.normPts.map(function (np) { return { x: np.nx * drawW, y: np.ny * drawH }; });
-          var lw = (mk.baseWidth || 3) * (drawW / (mk.refW || drawW));
-          drawStyledStroke(ctx, pts, mk.color, mk.brushType, lw, mk.alpha, 0, 0, 1, 1);
-        }
-
+          var sw = (mk.baseWidth || 3) * (drawW / (mk.refW || drawW));
+          drawStyledStroke(ctx, pts, mk.color, mk.brushType, sw, mk.alpha, 0, 0, 1, 1);
+        });
         if (buLiveStroke) {
           drawStyledStroke(ctx, buLiveStroke.pts, buLiveStroke.color, buLiveStroke.brushType, buLiveStroke.lineWidth, buLiveStroke.alpha, 0, 0, 1, 1);
         }
-
         if (buLassoPts.length > 1) {
-          ctx.save();
           ctx.strokeStyle = '#38bdf8';
-          ctx.fillStyle = 'rgba(56, 189, 248, 0.18)';
           ctx.lineWidth = 2;
           ctx.setLineDash([5, 4]);
           ctx.beginPath();
           ctx.moveTo(buLassoPts[0].x, buLassoPts[0].y);
-          for (var j = 1; j < buLassoPts.length; j++) ctx.lineTo(buLassoPts[j].x, buLassoPts[j].y);
+          for (var i = 1; i < buLassoPts.length; i++) ctx.lineTo(buLassoPts[i].x, buLassoPts[i].y);
           ctx.closePath();
-          ctx.fill();
           ctx.stroke();
-          ctx.restore();
         }
         ctx.restore();
       }
 
       function eraseBlowupMarkupsNear(x, y, drawW, drawH) {
-        if (!blowupTargetPic || !blowupTargetPic.markups.length) return;
+        if (!blowupTargetPic || !Array.isArray(blowupTargetPic.markups)) return;
         var before = blowupTargetPic.markups.length;
-        var filtered = blowupTargetPic.markups.filter(function (mk) {
+        blowupTargetPic.markups = blowupTargetPic.markups.filter(function (mk) {
           return !mk.normPts.some(function (np) {
             var dx = np.nx * drawW - x;
             var dy = np.ny * drawH - y;
-            return Math.hypot(dx, dy) < 16;
+            return Math.hypot(dx, dy) < 18;
           });
         });
-        if (filtered.length !== before) {
-          buUndo.push(JSON.stringify(blowupTargetPic.markups));
-          blowupTargetPic.markups = filtered;
+        if (blowupTargetPic.markups.length !== before) {
           renderBlowupCanvas();
         }
       }
 
+      function openBlowupEditor(picObj) {
+        blowupTargetPic = picObj;
+        if (!Array.isArray(blowupTargetPic.markups)) blowupTargetPic.markups = [];
+        buUndo = [];
+        buRedo = [];
+        updateBlowupToolUI();
+        el('blowupModal').classList.remove('hidden');
+        setTimeout(renderBlowupCanvas, 30);
+      }
+
       // =========================================================================
-      // UNIFIED POINTER / TOUCH / MOUSE INPUT HANDLER FOR #inkCanvas
+      // POINTER / TOUCH INPUT HANDLERS (WRITE, SKETCH, LASSO, TAPS, LONG-PRESS)
       // =========================================================================
       var activeInputType = null;
       var isDrawing = false;
       var isTwoFingerPan = false;
       var lastTwoFingerY = 0;
-      var tapStartPos = null;
-      var tapStartTime = 0;
-      var tripleTapCount = 0;
-      var lastTapUpTime = 0;
-      var lastTapUpPos = null;
+      var strokeStartTime = 0;
+      var strokeStartX = 0;
+      var strokeStartY = 0;
       var longPressTimer = null;
-      var draggingFloatingPic = null;
-      var dragPicOffset = { x: 0, y: 0 };
+      var longPressTriggered = false;
+      var tapCount = 0;
+      var lastTapTime = 0;
+      var lastTapX = 0;
+      var lastTapY = 0;
+      var tapActionTimer = null;
 
       function getCanvasLocalCoords(clientX, clientY) {
         var rect = el('inkCanvas').getBoundingClientRect();
@@ -3031,107 +2810,91 @@ document.addEventListener('click',function(event){
         };
       }
 
-      function cancelLongPress() {
-        if (longPressTimer) {
-          clearTimeout(longPressTimer);
-          longPressTimer = null;
-        }
-      }
+      function relocateCursorTo(wx, wy) {
+        commitPendingHandwriting();
+        clearAllBlinkingWords();
+        lastWrappedWordState = null;
 
-      function handleTapRelocateCursor(worldX, worldY) {
         var lineH = getLineHeight();
-        var clickedRow = Math.max(0, Math.floor((worldY - getTopPad()) / lineH));
-        ensureLineExists(clickedRow);
-        var line = state.lines[clickedRow];
+        var targetRow = Math.max(0, Math.floor((wy - getTopPad()) / lineH));
+        ensureLineExists(targetRow);
+        var line = state.lines[targetRow];
         var ctx = el('inkCanvas').getContext('2d');
         var curX = getMarginLeft() + 6;
         var bestCol = line.length;
 
         for (var c = 0; c < line.length; c++) {
           var w = getTokenWidth(line[c], ctx);
-          if (worldX < curX + w * 0.55) {
+          if (wx < curX + w * 0.5) {
             bestCol = c;
             break;
           }
           curX += w;
         }
-
-        state.activeLine = clickedRow;
+        state.activeLine = targetRow;
         state.cursorCol = bestCol;
-        cursorVisible = true;
         redrawCanvas();
         saveState();
       }
 
-      function startStrokeAt(localX, localY) {
+      function startStrokeAt(sx, sy) {
+        var wx = sx;
+        var wy = sy + state.scrollY;
+        strokeStartTime = Date.now();
+        strokeStartX = sx;
+        strokeStartY = sy;
+        longPressTriggered = false;
+        isDrawing = true;
+
         el('lassoPopup').classList.add('hidden');
         el('picLayerPopup').classList.add('hidden');
         el('wordPopup').classList.add('hidden');
-        el('colorPopover').classList.add('hidden');
 
-        var worldX = localX;
-        var worldY = localY + state.scrollY;
-        tapStartPos = { x: localX, y: localY, worldX: worldX, worldY: worldY };
-        tapStartTime = Date.now();
+        if (longPressTimer) clearTimeout(longPressTimer);
+        longPressTimer = setTimeout(function () {
+          longPressTimer = null;
+          if (!isDrawing) return;
+          var moved = Math.hypot((activeLiveStroke && activeLiveStroke.pts.length ? activeLiveStroke.pts[activeLiveStroke.pts.length - 1].x - wx : 0),
+                                 (activeLiveStroke && activeLiveStroke.pts.length ? activeLiveStroke.pts[activeLiveStroke.pts.length - 1].y - wy : 0));
+          if (moved > 10) return;
 
-        var hitTick = hitTestTickBoxAt(worldX, worldY);
-        if (hitTick) {
-          pushUndoSnapshot();
-          hitTick.checked = !hitTick.checked;
+          longPressTriggered = true;
+          isDrawing = false;
+          activeLiveStroke = null;
           redrawCanvas();
-          saveState();
-          return;
-        }
 
-        var hitPic = hitTestPictureAt(worldX, worldY);
-        if (hitPic) {
-          cancelLongPress();
-          longPressTimer = setTimeout(function () {
-            isDrawing = false;
-            activeLiveStroke = null;
-            draggingFloatingPic = null;
+          var hitPic = hitTestPicture(wx, wy);
+          if (hitPic) {
             selectedPicRef = hitPic;
-            var pop = el('picLayerPopup');
-            ['btnPicInline', 'btnPicFront', 'btnPicBehind'].forEach(function (id) { el(id).classList.remove('active'); });
-            var curMode = hitPic.kind === 'inline' ? 'inline' : hitPic.pic.layerMode;
-            if (curMode === 'inline') el('btnPicInline').classList.add('active');
-            if (curMode === 'front') el('btnPicFront').classList.add('active');
-            if (curMode === 'behind') el('btnPicBehind').classList.add('active');
-            pop.style.left = Math.max(10, Math.min(localX - 40, (el('a4Sheet').clientWidth || 320) - 260)) + 'px';
-            pop.style.top = Math.max(14, localY - 48) + 'px';
-            pop.classList.remove('hidden');
-          }, 450);
-
-          if (hitPic.kind === 'floating') {
-            draggingFloatingPic = hitPic.pic;
-            dragPicOffset = { x: worldX - hitPic.pic.x, y: worldY - hitPic.pic.y };
+            var pPop = el('picLayerPopup');
+            pPop.style.left = Math.max(8, Math.min(sx, (el('inkCanvas').clientWidth || 320) - 240)) + 'px';
+            pPop.style.top = Math.max(12, sy - 44) + 'px';
+            pPop.classList.remove('hidden');
             return;
           }
-          isDrawing = true;
+
+          var hitWord = hitTestInkWord(wx, wy);
+          if (hitWord) {
+            selectedWordRef = { row: hitWord.row, col: hitWord.col };
+            var wPop = el('wordPopup');
+            wPop.style.left = Math.max(8, Math.min(sx, (el('inkCanvas').clientWidth || 320) - 220)) + 'px';
+            wPop.style.top = Math.max(12, sy - 44) + 'px';
+            wPop.classList.remove('hidden');
+            redrawCanvas();
+          }
+        }, 520);
+
+        if (state.mode === 'lasso') {
+          lassoPolygon = [{ x: wx, y: wy }];
+          redrawCanvas();
           return;
         }
 
-        var hitWord = hitTestInkWordAt(worldX, worldY);
-        if (hitWord && state.mode !== 'lasso') {
-          cancelLongPress();
-          longPressTimer = setTimeout(function () {
-            isDrawing = false;
-            activeLiveStroke = null;
-            selectedWordRef = hitWord;
-            var wPop = el('wordPopup');
-            wPop.style.left = Math.max(10, Math.min(hitWord.x, (el('a4Sheet').clientWidth || 320) - 220)) + 'px';
-            wPop.style.top = Math.max(12, hitWord.y - state.scrollY - 46) + 'px';
-            wPop.classList.remove('hidden');
-            redrawCanvas();
-          }, 460);
-        }
-
-        isDrawing = true;
-        if (state.mode === 'lasso') {
-          lassoPolygon = [{ x: worldX, y: worldY }];
-          selectedLassoItems = null;
-        } else if (state.mode === 'write' || state.mode === 'sketch') {
-          if (shrinkTimer) clearTimeout(shrinkTimer);
+        if (state.mode === 'write' || state.mode === 'sketch') {
+          if (shrinkTimer) {
+            clearTimeout(shrinkTimer);
+            shrinkTimer = null;
+          }
           var brush = BRUSHES[state.brushIdx] || BRUSHES[0];
           var color = COLORS[state.colorIdx].hex;
           activeLiveStroke = {
@@ -3139,159 +2902,151 @@ document.addEventListener('click',function(event){
             brushType: brush.id,
             lineWidth: brush.width,
             alpha: brush.alpha,
-            pts: [{ x: worldX, y: worldY }]
+            pts: [{ x: wx, y: wy }]
           };
+          redrawCanvas();
         }
       }
 
-      function moveStrokeAt(localX, localY) {
-        var worldX = localX;
-        var worldY = localY + state.scrollY;
+      function moveStrokeAt(sx, sy) {
+        if (!isDrawing || longPressTriggered) return;
+        var wx = sx;
+        var wy = sy + state.scrollY;
 
-        if (tapStartPos) {
-          var dist = Math.hypot(localX - tapStartPos.x, localY - tapStartPos.y);
-          if (dist > 7) {
-            cancelLongPress();
-          }
+        if (Math.hypot(sx - strokeStartX, sy - strokeStartY) > 10 && longPressTimer) {
+          clearTimeout(longPressTimer);
+          longPressTimer = null;
         }
-
-        if (draggingFloatingPic) {
-          draggingFloatingPic.x = worldX - dragPicOffset.x;
-          draggingFloatingPic.y = worldY - dragPicOffset.y;
-          redrawCanvas();
-          return;
-        }
-
-        if (!isDrawing) return;
 
         if (state.mode === 'lasso') {
-          lassoPolygon.push({ x: worldX, y: worldY });
+          lassoPolygon.push({ x: wx, y: wy });
           redrawCanvas();
-        } else if (activeLiveStroke) {
-          activeLiveStroke.pts.push({ x: worldX, y: worldY });
+          return;
+        }
+
+        if (activeLiveStroke) {
+          activeLiveStroke.pts.push({ x: wx, y: wy });
           redrawCanvas();
         }
       }
 
-      function endStrokeAt(localX, localY) {
-        cancelLongPress();
-        var elapsed = Date.now() - tapStartTime;
-        var dist = tapStartPos ? Math.hypot(localX - tapStartPos.x, localY - tapStartPos.y) : 999;
-
-        if (draggingFloatingPic) {
-          draggingFloatingPic = null;
-          if (elapsed < 240 && dist < 7 && tapStartPos) {
-            var hitP = hitTestPictureAt(tapStartPos.worldX, tapStartPos.worldY);
-            if (hitP) openBlowupEditor(hitP.pic);
-          } else {
-            saveState();
-          }
-          tapStartPos = null;
+      function endStrokeAt(sx, sy) {
+        if (longPressTimer) {
+          clearTimeout(longPressTimer);
+          longPressTimer = null;
+        }
+        if (longPressTriggered) {
+          longPressTriggered = false;
+          isDrawing = false;
           return;
         }
-
-        if (!isDrawing) {
-          tapStartPos = null;
-          return;
-        }
+        if (!isDrawing) return;
         isDrawing = false;
 
-        if (elapsed < 220 && dist < 7 && tapStartPos) {
-          var hitPic = hitTestPictureAt(tapStartPos.worldX, tapStartPos.worldY);
-          if (hitPic) {
-            activeLiveStroke = null;
-            lassoPolygon = [];
-            tripleTapCount = 0;
-            openBlowupEditor(hitPic.pic);
-            tapStartPos = null;
-            return;
-          }
-
-          var nowUp = Date.now();
-          var nearPrevTap = lastTapUpPos && Math.hypot(localX - lastTapUpPos.x, localY - lastTapUpPos.y) < 42;
-          if (nowUp - lastTapUpTime < 550 && nearPrevTap) {
-            tripleTapCount += 1;
-          } else {
-            tripleTapCount = 1;
-          }
-          lastTapUpTime = nowUp;
-          lastTapUpPos = { x: localX, y: localY };
-
-          // Triple-tap relocates cursor anywhere on the page
-          if (tripleTapCount >= 3) {
-            tripleTapCount = 0;
-            clearAllBlinkingWords();
-            lastWrappedWordState = null;
-            activeLiveStroke = null;
-            lassoPolygon = [];
-            pendingStrokes = [];
-            if (shrinkTimer) clearTimeout(shrinkTimer);
-            handleTapRelocateCursor(tapStartPos.worldX, tapStartPos.worldY);
-            tapStartPos = null;
-            return;
-          }
-
-          // Double-tap toggles the blinking lasso ON (wrap to extreme left) or OFF (finish/un-wrap)
-          if (tripleTapCount === 2 && (state.mode === 'write' || state.mode === 'type')) {
-            activeLiveStroke = null;
-            lassoPolygon = [];
-            // Remove the stray dot created by the 1st tap of this double-tap
-            if (pendingStrokes.length > 0) {
-              var maybeDot = pendingStrokes[pendingStrokes.length - 1];
-              if (maybeDot && maybeDot.isQuickTapDot) {
-                pendingStrokes.pop();
-              }
-            }
-            if (!toggleOffBlinkingWordOrUndoWrap()) {
-              wrapLastWordToNextLineLeft();
-            }
-            tapStartPos = null;
-            return;
-          }
-
-          // In Write/Sketch mode, mark a single quick tap as a dot so double-tap can cleanly discard it
-          if (state.mode === 'write' || state.mode === 'sketch') {
-            if (activeLiveStroke) activeLiveStroke.isQuickTapDot = true;
-          } else {
-            activeLiveStroke = null;
-            lassoPolygon = [];
-            redrawCanvas();
-            tapStartPos = null;
-            return;
-          }
-        } else {
-          tripleTapCount = 0;
-        }
+        var wx = sx;
+        var wy = sy + state.scrollY;
+        var elapsed = Date.now() - strokeStartTime;
+        var dist = Math.hypot(sx - strokeStartX, sy - strokeStartY);
 
         if (state.mode === 'lasso') {
-          evaluateLassoSelection();
-        } else if (activeLiveStroke) {
-          if (state.mode === 'write') {
-            if (lastWrappedWordState) lastWrappedWordState.hasAppendedContinuation = true;
-            pendingStrokes.push(activeLiveStroke);
-            activeLiveStroke = null;
-            redrawCanvas();
-            scheduleHandwritingShrink();
-          } else if (state.mode === 'sketch') {
+          activeLiveStroke = null;
+          finalizeLassoSelection();
+          return;
+        }
+
+        // Quick tap detection (dist < 10px and elapsed < 240ms)
+        if (dist < 10 && elapsed < 240) {
+          activeLiveStroke = null;
+          redrawCanvas();
+
+          var tickObj = hitTestTickBox(wx, wy);
+          if (tickObj) {
             pushUndoSnapshot();
-            state.sketchStrokes.push(activeLiveStroke);
-            activeLiveStroke = null;
+            tickObj.checked = !tickObj.checked;
             redrawCanvas();
             saveState();
+            return;
+          }
+
+          var now = Date.now();
+          if (now - lastTapTime < 450 && Math.hypot(sx - lastTapX, sy - lastTapY) < 42) {
+            tapCount += 1;
           } else {
-            activeLiveStroke = null;
+            tapCount = 1;
+          }
+          lastTapTime = now;
+          lastTapX = sx;
+          lastTapY = sy;
+
+          if (tapActionTimer) {
+            clearTimeout(tapActionTimer);
+            tapActionTimer = null;
+          }
+
+          if (tapCount >= 3) {
+            tapCount = 0;
+            relocateCursorTo(wx, wy);
+            return;
+          }
+
+          tapActionTimer = setTimeout(function () {
+            tapActionTimer = null;
+            var recordedTaps = tapCount;
+            tapCount = 0;
+
+            if (recordedTaps === 2) {
+              var hitPic = hitTestPicture(wx, wy);
+              if (hitPic) {
+                openBlowupEditor(hitPic.pic);
+                return;
+              }
+              if (state.mode === 'write') {
+                toggleDoubleTapWordWrap();
+              }
+            } else if (recordedTaps === 1 && state.mode === 'write') {
+              // Single tap in Write mode acts as a quick dot on the active word
+              var brush = BRUSHES[state.brushIdx] || BRUSHES[0];
+              var color = COLORS[state.colorIdx].hex;
+              pendingStrokes.push({
+                color: color,
+                brushType: brush.id,
+                lineWidth: brush.width,
+                alpha: brush.alpha,
+                pts: [{ x: wx, y: wy }, { x: wx + 1, y: wy }]
+              });
+              redrawCanvas();
+              if (shrinkTimer) clearTimeout(shrinkTimer);
+              shrinkTimer = setTimeout(commitPendingHandwriting, state.delayMs);
+            }
+          }, 260);
+          return;
+        }
+
+        // Normal stroke finished
+        if (activeLiveStroke) {
+          var finishedStroke = activeLiveStroke;
+          activeLiveStroke = null;
+          if (state.mode === 'sketch') {
+            pushUndoSnapshot();
+            state.sketchStrokes.push(finishedStroke);
+            redrawCanvas();
+            saveState();
+          } else if (state.mode === 'write') {
+            pendingStrokes.push(finishedStroke);
+            redrawCanvas();
+            if (shrinkTimer) clearTimeout(shrinkTimer);
+            shrinkTimer = setTimeout(commitPendingHandwriting, state.delayMs);
           }
         }
-        tapStartPos = null;
       }
 
       // =========================================================================
-      // STORAGE PERSISTENCE & FOLDER DIRECTORY TREE UI
+      // PERSISTENCE (SAVE / LOAD WORKSPACE)
       // =========================================================================
       function saveState() {
-        savedNotes[state.noteId] = {
+        var noteSnapshot = {
           noteId: state.noteId,
-          folderId: state.folderId || 'folder_personal',
+          folderId: state.folderId,
           title: state.title,
           theme: state.theme,
           themeIdx: state.themeIdx,
@@ -3311,39 +3066,27 @@ document.addEventListener('click',function(event){
           canvasPictures: state.canvasPictures,
           updatedAt: Date.now()
         };
+        savedNotes[state.noteId] = JSON.parse(JSON.stringify(noteSnapshot));
+
         var workspacePayload = {
           schemaVersion: SCHEMA_VERSION,
           currentId: state.noteId,
           folders: folders,
           notes: savedNotes
         };
+        safeSet('nedla_notes_v8', JSON.stringify(workspacePayload));
         writeToIndexedDB(workspacePayload);
-        try {
-          var prevRaw = safeGet('nedla_notes_v8') || safeGet('nedla_notes_v7');
-          if (prevRaw) safeSet('nedla_notes_backup_prev', prevRaw);
-          safeSet('nedla_notes_v8', JSON.stringify(workspacePayload));
-        } catch (e) {}
       }
 
-      function applyLoadedWorkspace(parsed) {
-        var clean = migrateAndSanitizeWorkspace(parsed);
+      function applyLoadedWorkspace(rawObj) {
+        var clean = migrateAndSanitizeWorkspace(rawObj);
         if (!clean) return false;
         folders = clean.folders;
         savedNotes = clean.notes;
-        var target = savedNotes[clean.currentId] || Object.values(savedNotes)[0];
-        if (!target) return false;
-
-        Object.assign(state, target);
-        state.mode = 'write';
-        if (!state.folderId) state.folderId = 'folder_personal';
-        if (typeof target.bgPhotoData === 'string' && target.bgPhotoData) {
-          state.bgPhotoData = target.bgPhotoData;
-        } else {
-          state.bgPhotoData = null;
-          if (THEMES[state.themeIdx] && THEMES[state.themeIdx].id === 'gphotos') {
-            state.themeIdx = 0;
-            state.theme = 'yellow';
-          }
+        var activeNote = savedNotes[clean.currentId] || Object.values(savedNotes)[0];
+        if (activeNote) {
+          Object.assign(state, JSON.parse(JSON.stringify(activeNote)));
+          state.mode = 'write';
         }
         return true;
       }
@@ -3968,7 +3711,7 @@ document.addEventListener('click',function(event){
         });
         el('btnCopyAppHtml').addEventListener('click', function () {
           el('drawerBackdrop').classList.add('hidden');
-          copyHtmlCodeToClipboard(true);
+          copyHtmlCodeToClipboard();
         });
         el('btnGuideDownloadNow').addEventListener('click', function () {
           el('installGuideBackdrop').classList.add('hidden');
@@ -3976,10 +3719,10 @@ document.addEventListener('click',function(event){
         });
         el('btnGuideCopyNow').addEventListener('click', function () {
           el('installGuideBackdrop').classList.add('hidden');
-          copyHtmlCodeToClipboard(true);
+          copyHtmlCodeToClipboard();
         });
         el('btnSelectCopySource').addEventListener('click', function () {
-          copyHtmlCodeToClipboard(true);
+          copyHtmlCodeToClipboard();
         });
         el('btnShareSourceCode').addEventListener('click', function () {
           var docHtml = el('sourceExportTextarea').value || getCleanSelfHtml();
@@ -3989,7 +3732,7 @@ document.addEventListener('click',function(event){
               text: docHtml
             }).catch(function () {});
           } else {
-            copyHtmlCodeToClipboard(true);
+            copyHtmlCodeToClipboard();
           }
         });
         el('btnCloseSourceExport').addEventListener('click', function () { el('sourceExportBackdrop').classList.add('hidden'); });
@@ -4076,7 +3819,6 @@ document.addEventListener('click',function(event){
           saveState();
         });
 
-        // Blow-Up Picture Markup Modal Events
         var buCanvas = el('blowupCanvas');
         var buDrawing = false;
 
